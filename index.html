@@ -1,0 +1,654 @@
+<!doctype html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atletinio Rengimo Centras – sporto klubas Vilniuje</title>
+<meta name="description" content="Atletinio Rengimo Centras (ARC) Vilniuje: asmeninės ir grupinės treniruotės, atletinis rengimas sporto komandoms ir masažas.">
+<meta name="theme-color" content="#0F100D">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Atletinio Rengimo Centras – sporto klubas Vilniuje">
+<meta property="og:description" content="Asmeninės ir grupinės treniruotės, atletinis rengimas sporto komandoms ir masažas.">
+<meta property="og:locale" content="lt_LT">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230F100D'/%3E%3Cpath d='M7 7H25V19.2L19.2 25H7Z' fill='%23AF2B1E'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0F100D; --surface:#1A1B17; --line:#2C2D28; --line2:#3A3B35;
+  --text:#F4F4EF; --muted:#A9AAA2; --muted2:#C9CAC2; --soft:#D6D7CF;
+  --light:#F3F2ED; --ink:#0F100D; --ink-muted:#55564F; --ink-body:#3E3F39;
+  --accent:#AF2B1E; --accent-soft:#FBE3DF;
+  --display:"Barlow Condensed", "Arial Narrow", sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{max-width:1280px;margin:0 auto;padding:0 24px}
+section[id]{scroll-margin-top:80px}
+.section{padding:104px 0}
+.light{background:var(--light);color:var(--ink)}
+.red{background:var(--accent);color:#fff}
+
+/* Bendri elementai */
+.eyebrow{display:flex;align-items:center;gap:12px;margin:0 0 14px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+.eyebrow::before{content:"";width:24px;height:3px;background:var(--accent)}
+.light .eyebrow{color:var(--accent)}
+.red .eyebrow{color:#fff}
+.red .eyebrow::before{background:#fff}
+.title{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(42px,5vw,64px);line-height:.95;text-transform:uppercase}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px 48px;margin-bottom:48px}
+.sec-head p{margin:0;max-width:440px;font-size:17px;line-height:1.6;color:var(--muted)}
+.light .sec-head p{color:var(--ink-body)}
+.red .sec-head p{color:var(--accent-soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:999px;border:1px solid transparent;font:inherit;font-weight:600;font-size:16px;cursor:pointer;transition:opacity .15s}
+.btn:hover{opacity:.88}
+.btn-accent{background:var(--accent);color:#fff}
+.btn-outline{border-color:#4A4B44;color:var(--text)}
+.light .btn-outline{border-color:var(--ink);color:var(--ink)}
+.btn-sm{min-height:44px;padding:0 20px;font-size:15px}
+.link-u{color:var(--text);font-weight:600;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:4px}
+.placeholder{display:flex;align-items:center;justify-content:center;font-size:14px;color:#8E8F87;background:repeating-linear-gradient(135deg,#1A1B17 0 14px,#161713 14px 28px)}
+.light .placeholder{color:var(--ink-muted);background:repeating-linear-gradient(135deg,#E6E5DE 0 14px,#EDECE6 14px 28px)}
+.ph-img{position:relative;overflow:hidden}
+.ph-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+/* Antraštė */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(15,16,13,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header-row{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-mark{width:26px;height:26px;background:var(--accent);clip-path:polygon(0 0,100% 0,100% 68%,68% 100%,0 100%)}
+.logo-text{font-family:var(--display);font-weight:800;font-size:30px;letter-spacing:.05em}
+.logo-sub{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;line-height:1.3;color:var(--muted);padding-left:12px;border-left:1px solid var(--line2)}
+.nav{display:flex;gap:24px;font-size:15px;font-weight:500;color:var(--soft)}
+.nav a:hover{color:#fff}
+.header-actions{display:flex;align-items:center;gap:12px}
+.burger{display:none;width:44px;height:44px;align-items:center;justify-content:center;background:transparent;border:1px solid var(--line2);color:var(--text);border-radius:10px;cursor:pointer}
+.mobile-nav{display:none;flex-direction:column;padding:4px 24px 24px;border-top:1px solid var(--line)}
+.mobile-nav.open{display:flex}
+.mobile-nav a{padding:14px 0;font-size:18px;border-bottom:1px solid var(--line)}
+.mobile-nav .btn{margin-top:18px;border-bottom:0}
+@media (max-width:1140px){.nav,.header-cta,.header-row .logo-sub{display:none}.burger{display:inline-flex}}
+@media (min-width:1141px){.mobile-nav.open{display:none}}
+
+/* Pagrindinis blokas */
+.hero{display:flex;flex-wrap:wrap;gap:48px;align-items:stretch;padding-top:72px;padding-bottom:88px}
+.hero-copy{flex:1 1 540px;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:28px}
+.kicker{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.hero h1{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(64px,8.6vw,132px);line-height:.88;text-transform:uppercase}
+.hero h1 span{color:var(--accent)}
+.lead{margin:0;max-width:540px;font-size:19px;line-height:1.55;color:var(--muted2)}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:flex;flex-wrap:wrap;gap:20px 40px;padding-top:24px;border-top:1px solid var(--line)}
+.fact-label{font-size:13px;color:var(--muted);margin-bottom:4px}
+.fact-value{font-family:var(--display);font-size:26px;font-weight:700}
+.hero-media{flex:1 1 420px;min-width:0;min-height:540px;border-radius:22px;border:1px solid var(--line)}
+.hero-card{position:absolute;left:20px;right:20px;bottom:20px;z-index:1;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:18px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
+.hero-card small{display:block;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.hero-card strong{display:block;margin-top:2px;font-family:var(--display);font-size:26px;font-weight:700}
+
+/* Juosta */
+.band{background:var(--accent);color:#fff}
+.band-row{padding-top:18px;padding-bottom:18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 28px;font-family:var(--display);font-weight:800;font-size:30px;text-transform:uppercase;letter-spacing:.04em}
+.band-row i{display:block;width:10px;height:10px;background:#fff}
+
+/* Paslaugos */
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:30px;display:flex;flex-direction:column;gap:16px}
+.icon-tile{width:52px;height:52px;border-radius:14px;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center}
+.card h3{margin:8px 0 0;font-family:var(--display);font-weight:700;font-size:30px;line-height:1.05;text-transform:uppercase}
+.card p{margin:0;font-size:16px;line-height:1.6;color:var(--muted)}
+.card-meta{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);font-size:14px;font-weight:500;color:var(--soft)}
+
+/* Apie */
+.split{display:flex;flex-wrap:wrap;gap:56px;align-items:center}
+.split > *{flex:1 1 460px;min-width:0}
+.about-media{min-height:460px;border-radius:22px}
+.stack{display:flex;flex-direction:column;gap:24px}
+.body-lg{margin:0;font-size:18px;line-height:1.65;color:var(--ink-body)}
+.checks{display:flex;flex-direction:column;gap:14px;margin:4px 0 0;padding:0;list-style:none}
+.checks li{display:flex;gap:14px;align-items:flex-start;font-size:17px;line-height:1.5}
+.check{flex:none;width:28px;height:28px;border-radius:8px;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center}
+.checks span:last-child{padding-top:2px}
+
+/* Tvarkaraštis */
+.rows{border-top:1px solid var(--line)}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:12px 32px;padding:24px 4px;border-bottom:1px solid var(--line)}
+.row-time{min-width:200px;font-family:var(--display);font-weight:700;font-size:34px}
+.row-time.muted{color:var(--muted)}
+.row-info{flex:1 1 280px;min-width:0}
+.row-info strong{display:block;font-size:19px;font-weight:600}
+.row-info span{display:block;margin-top:4px;font-size:15px;color:var(--muted)}
+.pill{padding:6px 12px;border-radius:999px;border:1px solid var(--line2);font-size:13px;font-weight:600;color:var(--soft)}
+.embed-slot{margin-top:40px;min-height:300px;border:1px dashed #4A4B44;border-radius:22px;padding:36px;background:#141511;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center}
+.embed-slot small{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.embed-slot strong{font-family:var(--display);font-weight:700;font-size:32px;text-transform:uppercase}
+.embed-slot p{margin:0;max-width:460px;font-size:15px;line-height:1.6;color:var(--muted)}
+
+/* Komandoms */
+.sports{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.sport{background:rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.28);border-radius:18px;padding:28px;display:flex;flex-direction:column;align-items:flex-start;gap:20px}
+.sport h3{margin:0;font-family:var(--display);font-weight:800;font-size:40px;line-height:1;text-transform:uppercase}
+.team-note{margin:32px 0 0;font-size:17px;line-height:1.6}
+.team-note a{font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+
+/* Kainos */
+.prices{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:stretch}
+.price-card{background:#fff;border:1px solid #DEDDD6;border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:18px}
+.price-card.dark{background:var(--bg);border-color:var(--bg);color:var(--text)}
+.price-card h3{margin:0;font-family:var(--display);font-weight:700;font-size:28px;text-transform:uppercase}
+.price{display:flex;align-items:baseline;gap:8px;min-height:64px}
+.price b{font-family:var(--display);font-weight:800;font-size:64px;line-height:1}
+.price span{font-size:15px;color:var(--ink-muted)}
+.price.as-text{align-items:flex-end;font-family:var(--display);font-weight:800;font-size:34px;line-height:1.05;text-transform:uppercase}
+.price-desc{margin:0;font-size:15px;line-height:1.5;color:var(--ink-muted)}
+.dark .price span,.dark .price-desc{color:var(--muted)}
+.features{display:flex;flex-direction:column;gap:10px;margin:0;padding:18px 0 0;list-style:none;border-top:1px solid #E6E5DE;font-size:15px}
+.dark .features{border-top-color:var(--line)}
+.dark .features svg{color:var(--accent)}
+.features li{display:flex;gap:10px}
+.features svg{flex:none;margin-top:2px}
+.price-card .btn{margin-top:auto;width:100%;min-height:50px}
+.small-note{margin:24px 0 0;font-size:15px;line-height:1.6;color:var(--ink-body)}
+.steps-wrap{margin-top:80px;padding-top:48px;border-top:1px solid #DEDDD6}
+.steps-wrap h3{margin:0 0 32px;font-family:var(--display);font-weight:800;font-size:40px;text-transform:uppercase}
+.steps{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.step{border-top:2px solid var(--accent);padding-top:20px;display:flex;flex-direction:column;gap:10px}
+.step-num{font-family:var(--display);font-weight:800;font-size:52px;line-height:1;color:var(--accent)}
+.step-title{font-family:var(--display);font-weight:700;font-size:26px;text-transform:uppercase}
+.step p{margin:0;font-size:16px;line-height:1.6;color:var(--ink-muted)}
+
+/* Masažas */
+.massage{display:flex;flex-wrap:wrap;gap:48px}
+.massage > div{flex:1 1 460px;min-width:0}
+.massage .lead-sm{margin:0;max-width:520px;font-size:17px;line-height:1.6;color:var(--muted)}
+.massage .checks li{color:var(--soft)}
+.massage .btn{align-self:flex-start}
+.massage .embed-slot{margin-top:0;min-height:520px}
+
+/* Treneriai */
+.trainers{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.trainer{display:flex;flex-direction:column;gap:14px}
+.trainer .photo{aspect-ratio:4/5;border-radius:18px}
+.trainer-name{font-family:var(--display);font-weight:700;font-size:26px;text-transform:uppercase}
+.trainer-role{margin-top:2px;font-size:15px;color:var(--ink-muted)}
+
+/* DUK */
+.faq{display:flex;flex-wrap:wrap;gap:48px}
+.faq-head{flex:1 1 320px;min-width:0}
+.faq-head .title{margin-bottom:20px}
+.faq-head p{margin:0;font-size:17px;line-height:1.6;color:var(--muted)}
+.faq-list{flex:2 1 560px;min-width:0;border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line)}
+summary{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:24px 0;font-size:19px;font-weight:600;list-style:none;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+summary svg{flex:none;transition:transform .2s}
+details[open] summary svg{transform:rotate(45deg)}
+details p{margin:0 0 24px;max-width:640px;font-size:16px;line-height:1.65;color:var(--muted)}
+
+/* Kontaktai */
+.contact{display:flex;flex-wrap:wrap;gap:48px}
+.contact > *{flex:1 1 440px;min-width:0}
+.contact-info{display:flex;flex-direction:column;gap:28px}
+.info-grid{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.info-label{margin-bottom:8px;font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-muted)}
+.info-value{font-size:17px;line-height:1.5}
+.info-value a{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
+.map{min-height:240px;border-radius:18px}
+.form{background:#fff;border:1px solid #DEDDD6;border-radius:22px;padding:36px;display:flex;flex-direction:column;gap:18px}
+.form h3{margin:0;font-family:var(--display);font-weight:800;font-size:36px;line-height:1;text-transform:uppercase}
+.form > p{margin:0;font-size:15px;line-height:1.55;color:var(--ink-muted)}
+.form label{display:flex;flex-direction:column;gap:8px;font-size:14px;font-weight:600}
+.form input,.form select,.form textarea{min-height:50px;padding:0 16px;border:1px solid #CFCEC6;border-radius:12px;background:#FAFAF7;color:var(--ink);font:inherit;font-size:16px;font-weight:400}
+.form textarea{min-height:110px;padding:14px 16px;resize:vertical}
+.form input:focus,.form select:focus,.form textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+.form .btn{background:var(--ink);color:#fff;border:0}
+.form-note{margin:0;font-size:13px;line-height:1.5;color:var(--ink-muted)}
+
+/* Poraštė */
+.footer{border-top:1px solid var(--line)}
+.footer-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:40px;padding-top:64px;padding-bottom:32px}
+.footer-brand{flex:1 1 280px;display:flex;flex-direction:column;gap:14px}
+.footer-brand p{margin:0;max-width:300px;font-size:15px;line-height:1.6;color:var(--muted)}
+.footer-nav{display:flex;flex-wrap:wrap;gap:48px;font-size:15px}
+.footer-col{display:flex;flex-direction:column;gap:12px}
+.footer-col span{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.footer-col a:hover{color:#fff}
+.footer-bottom{padding-top:24px;padding-bottom:24px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+
+@media (max-width:600px){
+  .section{padding:72px 0}
+  .hero{padding-top:48px;padding-bottom:64px}
+  .hero-media{min-height:420px}
+  .form{padding:24px}
+  .row-time{min-width:0}
+  .band-row{justify-content:flex-start;gap:4px 20px;font-size:22px}
+  .band-row i{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-row">
+    <a href="#top" class="logo" aria-label="Atletinio Rengimo Centras – į pradžią">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <span class="logo-text">ARC</span>
+      <span class="logo-sub">Atletinio rengimo<br>centras</span>
+    </a>
+    <nav class="nav" aria-label="Pagrindinis meniu">
+      <a href="#treniruotes">Treniruotės</a>
+      <a href="#tvarkarastis">Tvarkaraštis</a>
+      <a href="#komandoms">Komandoms</a>
+      <a href="#kainos">Kainos</a>
+      <a href="#masazas">Masažas</a>
+      <a href="#treneriai">Treneriai</a>
+      <a href="#kontaktai">Kontaktai</a>
+    </nav>
+    <div class="header-actions">
+      <a href="#kontaktai" class="btn btn-accent btn-sm header-cta">Registruokis</a>
+      <button class="burger" type="button" aria-label="Meniu" aria-expanded="false" aria-controls="mobile-nav">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobilus meniu">
+    <a href="#treniruotes">Treniruotės</a>
+    <a href="#tvarkarastis">Tvarkaraštis</a>
+    <a href="#komandoms">Komandoms</a>
+    <a href="#kainos">Kainos</a>
+    <a href="#masazas">Masažas</a>
+    <a href="#treneriai">Treneriai</a>
+    <a href="#kontaktai">Kontaktai</a>
+    <a href="#kontaktai" class="btn btn-accent">Registruokis</a>
+  </nav>
+</header>
+
+<main>
+
+<section id="top" class="container hero">
+  <div class="hero-copy">
+    <div class="kicker"><span class="dot"></span>Atletinio Rengimo Centras · Vilnius</div>
+    <h1>Stiprėk<br>kiekvieną<br>dieną<span>.</span></h1>
+    <p class="lead">Asmeninės ir grupinės treniruotės, atletinis rengimas sporto komandoms ir masažo kabinetai – vienoje vietoje Vilniuje.</p>
+    <div class="btn-row">
+      <a href="#kontaktai" class="btn btn-accent">Registruokis <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="#kainos" class="btn btn-outline">Žiūrėti kainas</a>
+    </div>
+    <div class="facts">
+      <div><div class="fact-label">Asmeninės treniruotės</div><div class="fact-value">06:00–15:00</div></div>
+      <div><div class="fact-label">Grupinės treniruotės</div><div class="fact-value">07:00 ir 12:00</div></div>
+      <div><div class="fact-label">Komandų treniruotės</div><div class="fact-value">Nuo 15:00</div></div>
+    </div>
+  </div>
+  <!-- NUOTRAUKA: įkelkite failą į aplanką images/ ir vietoj <span> įrašykite: <img src="images/hero.jpg" alt="ARC treniruočių salė"> -->
+  <div class="hero-media placeholder ph-img">
+    <span>Pagrindinė nuotrauka – jūsų salė</span>
+    <div class="hero-card">
+      <div><small>Grupinės treniruotės</small><strong>07:00 ir 12:00</strong></div>
+      <a href="#tvarkarastis" class="btn btn-accent btn-sm">Tvarkaraštis</a>
+    </div>
+  </div>
+</section>
+
+<div class="band">
+  <div class="container band-row" aria-label="Jėga, greitis, ištvermė, judrumas, atsigavimas">
+    <span>Jėga</span><i aria-hidden="true"></i><span>Greitis</span><i aria-hidden="true"></i><span>Ištvermė</span><i aria-hidden="true"></i><span>Judrumas</span><i aria-hidden="true"></i><span>Atsigavimas</span>
+  </div>
+</div>
+
+<section id="treniruotes" class="section">
+  <div class="container">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Paslaugos</p>
+        <h2 class="title">Viskas, ko reikia<br>tavo progresui</h2>
+      </div>
+      <p>Treniruokis individualiai su treneriu, prisijunk prie grupės ar atvesk savo komandą – o po krūvio atsigauk masažo kabinete.</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <span class="icon-tile"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6v12M18 6v12M3 9.5v5M21 9.5v5M6 12h12"/></svg></span>
+        <h3>Asmeninės treniruotės</h3>
+        <p>Treniruokis salėje su asmeniniu treneriu. Programa pagal tavo tikslus ir nuolatinė technikos priežiūra.</p>
+        <div class="card-meta">06:00–15:00</div>
+      </article>
+      <article class="card">
+        <span class="icon-tile"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 14.8c1.6.8 2.6 2.6 3 5.2"/></svg></span>
+        <h3>Grupinės treniruotės</h3>
+        <p>Trenerio vedamos treniruotės grupėje – energija ir motyvacija, kurią sukuria bendras darbas.</p>
+        <div class="card-meta">07:00 ir 12:00</div>
+      </article>
+      <article class="card">
+        <span class="icon-tile"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M5.6 5.6c3.5 3.5 3.5 9.3 0 12.8M18.4 5.6c-3.5 3.5-3.5 9.3 0 12.8"/></svg></span>
+        <h3>Komandų rengimas</h3>
+        <p>Atletinis rengimas krepšinio, tinklinio, rankinio ir futbolo komandoms pagrindinėje salėje.</p>
+        <div class="card-meta">Nuo 15:00</div>
+      </article>
+      <article class="card">
+        <span class="icon-tile"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11c0-2.5 1-4.5 2.5-4.5S12 8.5 12 11M12 11c0-2.5 1-4.5 2.5-4.5S17 8.5 17 11M4 11h16v2a7 7 0 0 1-7 7h-2a7 7 0 0 1-7-7z"/></svg></span>
+        <h3>Masažas</h3>
+        <p>Masažo kabinetai atsigavimui po treniruočių ar varžybų. Registruokis tau patogiu laiku.</p>
+        <div class="card-meta"><a href="#masazas" class="link-u">Registruotis masažui</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="apie" class="section light">
+  <div class="container split">
+    <!-- NUOTRAUKA: <img src="images/klubas.jpg" alt="ARC klubo erdvė"> -->
+    <div class="about-media placeholder ph-img"><span>Nuotrauka – klubo erdvė</span></div>
+    <div class="stack">
+      <p class="eyebrow" style="margin:0">Apie mus</p>
+      <h2 class="title">Treniruojamės<br>kaip atletai</h2>
+      <p class="body-lg">Atletinio Rengimo Centras (ARC) – vieta, kur treniruojasi ir pavieniai sportuojantys žmonės, ir sporto komandos. Rytais bei per pietus vyksta asmeninės ir grupinės treniruotės, o po pietų salė atitenka krepšinio, tinklinio, rankinio ir futbolo komandoms.</p>
+      <ul class="checks">
+        <li><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Asmeninės treniruotės su treneriu nuo 06:00 iki 15:00</span></li>
+        <li><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Atletinis rengimas komandinių sporto šakų komandoms</span></li>
+        <li><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Masažo kabinetai atsigavimui vietoje</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="tvarkarastis" class="section">
+  <div class="container">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Tvarkaraštis</p>
+        <h2 class="title">Dienos ritmas</h2>
+      </div>
+      <p>Pagrindinė salė lankytojams atvira nuo 06:00 iki 15:00. Nuo 15:00 joje vyksta sporto komandų treniruotės.</p>
+    </div>
+    <div class="rows">
+      <div class="row">
+        <div class="row-time">06:00–15:00</div>
+        <div class="row-info"><strong>Asmeninės treniruotės</strong><span>Su asmeniniu treneriu · laiką deriniesi su savo treneriu</span></div>
+        <span class="pill">30 €/mėn.</span>
+        <a href="#kontaktai" class="btn btn-outline btn-sm">Registruotis</a>
+      </div>
+      <div class="row">
+        <div class="row-time">07:00</div>
+        <div class="row-info"><strong>Rytinė grupinė treniruotė</strong><span>Trenerio vedama treniruotė grupėje</span></div>
+        <span class="pill">99 €/mėn.</span>
+        <a href="#kontaktai" class="btn btn-outline btn-sm">Registruotis</a>
+      </div>
+      <div class="row">
+        <div class="row-time">12:00</div>
+        <div class="row-info"><strong>Pietų grupinė treniruotė</strong><span>Trenerio vedama treniruotė grupėje</span></div>
+        <span class="pill">99 €/mėn.</span>
+        <a href="#kontaktai" class="btn btn-outline btn-sm">Registruotis</a>
+      </div>
+      <div class="row">
+        <div class="row-time muted">Nuo 15:00</div>
+        <div class="row-info"><strong>Komandų treniruotės</strong><span>Krepšinis, tinklinis, rankinis, futbolas · pagrindinė salė lankytojams uždaryta</span></div>
+        <a href="#komandoms" class="btn btn-outline btn-sm">Plačiau</a>
+      </div>
+    </div>
+    <!-- GLOFOX: šį bloką pakeiskite Glofox „Class Schedule“ kodu iš Website Integration Builder -->
+    <div class="embed-slot" id="glofox-schedule">
+      <small>Glofox</small>
+      <strong>Registracija į treniruotes</strong>
+      <p>Čia bus įterptas Glofox tvarkaraštis – lankytojai galės pasirinkti treniruotę, užsiregistruoti ir susimokėti tiesiai svetainėje.</p>
+    </div>
+  </div>
+</section>
+
+<section id="komandoms" class="section red">
+  <div class="container">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Komandoms</p>
+        <h2 class="title">Nuo 15:00 salė<br>priklauso komandoms</h2>
+      </div>
+      <p>Po pietų pagrindinėje salėje vyksta komandinių sporto šakų atletinio rengimo treniruotės. Šiuo metu salė individualiems lankytojams uždaryta.</p>
+    </div>
+    <div class="sports">
+      <div class="sport">
+        <svg width="120" height="130" viewBox="0 0 100 108" aria-hidden="true"><defs><radialGradient id="bbFill" cx="36%" cy="30%" r="78%"><stop offset="0" stop-color="#F7A35C"/><stop offset="0.5" stop-color="#DE6A22"/><stop offset="1" stop-color="#7E300A"/></radialGradient><radialGradient id="bbShine" cx="34%" cy="26%" r="42%"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.4"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient><pattern id="bbDots" width="2.6" height="2.6" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="0.42" fill="#3A1604" fill-opacity="0.35"/></pattern><clipPath id="bbClip"><circle cx="50" cy="50" r="46"/></clipPath></defs><ellipse cx="50" cy="103" rx="30" ry="4" fill="#000" fill-opacity="0.3"/><circle cx="50" cy="50" r="46" fill="url(#bbFill)"/><circle cx="50" cy="50" r="46" fill="url(#bbDots)"/><g clip-path="url(#bbClip)" fill="none" stroke="#1E1108" stroke-width="2.6" stroke-linecap="round"><path d="M50 2v96M2 50h96M17 15c12 9 18.5 21.5 18.5 35S29 76 17 85M83 15c-12 9-18.5 21.5-18.5 35S71 76 83 85"/></g><circle cx="50" cy="50" r="46" fill="url(#bbShine)"/><circle cx="50" cy="50" r="45.5" fill="none" stroke="#4A1D05" stroke-opacity="0.6"/></svg>
+        <h3>Krepšinis</h3>
+      </div>
+      <div class="sport">
+        <svg width="120" height="130" viewBox="0 0 100 108" aria-hidden="true"><defs><clipPath id="vbClip"><circle cx="50" cy="50" r="46"/></clipPath><radialGradient id="vbShade" cx="38%" cy="30%" r="72%"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/><stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="0.8" stop-color="#000" stop-opacity="0.12"/><stop offset="1" stop-color="#000" stop-opacity="0.45"/></radialGradient></defs><ellipse cx="50" cy="103" rx="30" ry="4" fill="#000" fill-opacity="0.3"/><circle cx="50" cy="50" r="46" fill="#F5F4EE"/><g clip-path="url(#vbClip)"><path d="M33.5 55.7Q32 18 56 4.4A46 46 0 0 0 33 7.5Q16 24 18.2 53.3Z" fill="#1F4E9E"/><path transform="rotate(120 50 50)" d="M33.5 55.7Q32 18 56 4.4A46 46 0 0 0 33 7.5Q16 24 18.2 53.3Z" fill="#F2C230"/><g fill="none" stroke="#3A3A36" stroke-opacity="0.55" stroke-width="1.3" stroke-linecap="round"><path d="M50 50Q50 20 82 15M33.5 55.7Q32 18 56 4.4M18.2 53.3Q16 24 33 7.5"/><path transform="rotate(120 50 50)" d="M50 50Q50 20 82 15M33.5 55.7Q32 18 56 4.4M18.2 53.3Q16 24 33 7.5"/><path transform="rotate(240 50 50)" d="M50 50Q50 20 82 15M33.5 55.7Q32 18 56 4.4M18.2 53.3Q16 24 33 7.5"/></g></g><circle cx="50" cy="50" r="46" fill="url(#vbShade)"/></svg>
+        <h3>Tinklinis</h3>
+      </div>
+      <div class="sport">
+        <svg width="120" height="130" viewBox="0 0 100 108" aria-hidden="true"><defs><clipPath id="hbClip"><circle cx="50" cy="50" r="46"/></clipPath><radialGradient id="hbShade" cx="38%" cy="30%" r="72%"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/><stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="0.8" stop-color="#000" stop-opacity="0.12"/><stop offset="1" stop-color="#000" stop-opacity="0.45"/></radialGradient></defs><ellipse cx="50" cy="103" rx="30" ry="4" fill="#000" fill-opacity="0.3"/><circle cx="50" cy="50" r="46" fill="#F5F4EE"/><g clip-path="url(#hbClip)" stroke="#14224F" stroke-width="1.2" stroke-linejoin="round"><g fill="#F2C230"><polygon points="50,37 50,24 63.8,18.9 75.3,27.3 74.7,42 62.4,46"/><polygon points="62.4,46 74.7,42 83.8,53.6 79.4,67 65.3,71 57.6,60.5"/><polygon points="57.6,60.5 65.3,71 57.1,83.3 42.9,83.3 34.7,71 42.4,60.5"/><polygon points="42.4,60.5 34.7,71 20.6,67 16.2,53.6 25.3,42 37.6,46"/><polygon points="37.6,46 25.3,42 24.7,27.3 36.2,18.9 50,24 50,37"/></g><g fill="#1C2F6B"><polygon points="50,37 62.4,46 57.6,60.5 42.4,60.5 37.6,46"/><polygon points="63.8,18.9 68.3,5.5 82.3,5.5 86.7,18.9 75.3,27.3"/><polygon points="83.8,53.6 98,53.6 102.3,67 90.9,75.3 79.4,67"/><polygon points="57.1,83.3 61.4,96.7 50,105 38.6,96.7 42.9,83.3"/><polygon points="20.6,67 9.1,75.3 -2.3,67 2,53.6 16.2,53.6"/><polygon points="24.7,27.3 13.3,18.9 17.7,5.5 31.8,5.5 36.2,18.9"/></g></g><circle cx="50" cy="50" r="46" fill="url(#hbShade)"/></svg>
+        <h3>Rankinis</h3>
+      </div>
+      <div class="sport">
+        <svg width="120" height="130" viewBox="0 0 100 108" aria-hidden="true"><defs><clipPath id="fbClip"><circle cx="50" cy="50" r="46"/></clipPath><radialGradient id="fbShade" cx="38%" cy="30%" r="72%"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/><stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="0.8" stop-color="#000" stop-opacity="0.12"/><stop offset="1" stop-color="#000" stop-opacity="0.45"/></radialGradient></defs><ellipse cx="50" cy="103" rx="30" ry="4" fill="#000" fill-opacity="0.3"/><circle cx="50" cy="50" r="46" fill="#F5F4EE"/><g clip-path="url(#fbClip)" stroke="#2B2B2B" stroke-width="1.2" stroke-linejoin="round"><g fill="#161616"><polygon points="50,37 62.4,46 57.6,60.5 42.4,60.5 37.6,46"/><polygon points="63.8,18.9 68.3,5.5 82.3,5.5 86.7,18.9 75.3,27.3"/><polygon points="83.8,53.6 98,53.6 102.3,67 90.9,75.3 79.4,67"/><polygon points="57.1,83.3 61.4,96.7 50,105 38.6,96.7 42.9,83.3"/><polygon points="20.6,67 9.1,75.3 -2.3,67 2,53.6 16.2,53.6"/><polygon points="24.7,27.3 13.3,18.9 17.7,5.5 31.8,5.5 36.2,18.9"/></g><path fill="none" d="M50 37V24M62.4 46L74.7 42M57.6 60.5L65.3 71M42.4 60.5L34.7 71M37.6 46L25.3 42M63.8 18.9L50 24L36.2 18.9M75.3 27.3L74.7 42L83.8 53.6M79.4 67L65.3 71L57.1 83.3M42.9 83.3L34.7 71L20.6 67M16.2 53.6L25.3 42L24.7 27.3"/></g><circle cx="50" cy="50" r="46" fill="url(#fbShade)"/></svg>
+        <h3>Futbolas</h3>
+      </div>
+    </div>
+    <p class="team-note">Treniruojate komandą? <a href="#kontaktai">Susisiekite dėl salės laiko</a></p>
+  </div>
+</section>
+
+<section id="kainos" class="section light">
+  <div class="container">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Kainos</p>
+        <h2 class="title">Abonementai</h2>
+      </div>
+      <p>Pasirink tau tinkamą treniruočių formatą – individualiai su treneriu ar grupėje.</p>
+    </div>
+    <div class="prices">
+      <article class="price-card">
+        <h3>Asmeninės treniruotės</h3>
+        <div class="price"><b>30 €</b><span>/ mėn.</span></div>
+        <p class="price-desc">Salės abonementas treniruotėms su asmeniniu treneriu.</p>
+        <ul class="features">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Salė 06:00–15:00</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Treniruotės su asmeniniu treneriu</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Asmeninio trenerio kaina – individuali</li>
+        </ul>
+        <a href="#kontaktai" class="btn btn-outline">Registruotis</a>
+      </article>
+      <article class="price-card dark">
+        <h3>Grupinės treniruotės</h3>
+        <div class="price"><b>99 €</b><span>/ mėn.</span></div>
+        <p class="price-desc">Mėnesio abonementas trenerio vedamoms grupinėms treniruotėms.</p>
+        <ul class="features">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Treniruotės 07:00 ir 12:00</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Treniruotes veda treneris</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Motyvuojanti grupės atmosfera</li>
+        </ul>
+        <a href="#kontaktai" class="btn btn-accent">Registruotis</a>
+      </article>
+      <article class="price-card">
+        <h3>Masažas</h3>
+        <div class="price as-text">Kaina pagal procedūrą</div>
+        <p class="price-desc">Masažas mūsų masažo kabinetuose, registruojantis iš anksto.</p>
+        <ul class="features">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Atsigavimas po treniruočių</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Tau patogus laikas</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Registracija per Treatwell</li>
+        </ul>
+        <a href="#masazas" class="btn btn-outline">Registruotis masažui</a>
+      </article>
+    </div>
+    <p class="small-note">Asmeninio trenerio paslaugų kaina individuali – ją aptarsite su pasirinktu treneriu.</p>
+
+    <div class="steps-wrap">
+      <h3>Kaip pradėti</h3>
+      <div class="steps">
+        <div class="step"><span class="step-num">01</span><div class="step-title">Užsiregistruok</div><p>Palik kontaktus arba paskambink – suderinsime tau patogų laiką.</p></div>
+        <div class="step"><span class="step-num">02</span><div class="step-title">Ateik į treniruotę</div><p>Treneris aprodys salę ir padės pasirinkti tinkamą treniruočių formatą.</p></div>
+        <div class="step"><span class="step-num">03</span><div class="step-title">Įsigyk abonementą</div><p>Asmeninės treniruotės – 30 €/mėn., grupinės – 99 €/mėn.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="masazas" class="section">
+  <div class="container massage">
+    <div class="stack">
+      <p class="eyebrow" style="margin:0">Masažas</p>
+      <h2 class="title">Masažo kabinetai</h2>
+      <p class="lead-sm">Atsigavimas – tokia pat svarbi treniruočių dalis kaip ir krūvis. Užsiregistruok masažui po treniruotės, varžybų ar sunkios darbo dienos.</p>
+      <ul class="checks">
+        <li><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Procedūros, kainos ir laisvi laikai – vienoje vietoje</span></li>
+        <li><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Registruokis internetu tau patogiu metu</span></li>
+        <li><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Registracija vyksta per Treatwell sistemą</span></li>
+      </ul>
+      <!-- TREATWELL: href pakeiskite savo Treatwell puslapio nuoroda -->
+      <a href="#treatwell" class="btn btn-accent">Registruotis per Treatwell <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <!-- TREATWELL: šį bloką pakeiskite Treatwell registracijos valdiklio kodu -->
+    <div class="embed-slot" id="treatwell">
+      <small>Treatwell</small>
+      <strong>Masažo registracija</strong>
+      <p>Čia bus įterptas Treatwell registracijos langas su masažo procedūromis, kainomis ir laisvais laikais.</p>
+    </div>
+  </div>
+</section>
+
+<section id="treneriai" class="section light">
+  <div class="container">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Komanda</p>
+        <h2 class="title">Mūsų treneriai</h2>
+      </div>
+      <p>Patyrę specialistai, kurie padės sportuoti saugiai ir pasiekti rezultatų.</p>
+    </div>
+    <!-- TRENERIAI: nuotraukoms naudokite <img src="images/vardas.jpg" alt="Vardas Pavardė"> -->
+    <div class="trainers">
+      <div class="trainer"><div class="photo placeholder ph-img"><span>Trenerio nuotrauka</span></div><div><div class="trainer-name">Vardas Pavardė</div><div class="trainer-role">Asmeninės treniruotės</div></div></div>
+      <div class="trainer"><div class="photo placeholder ph-img"><span>Trenerio nuotrauka</span></div><div><div class="trainer-name">Vardas Pavardė</div><div class="trainer-role">Grupinės treniruotės</div></div></div>
+      <div class="trainer"><div class="photo placeholder ph-img"><span>Trenerio nuotrauka</span></div><div><div class="trainer-name">Vardas Pavardė</div><div class="trainer-role">Komandų atletinis rengimas</div></div></div>
+      <div class="trainer"><div class="photo placeholder ph-img"><span>Masažuotojo nuotrauka</span></div><div><div class="trainer-name">Vardas Pavardė</div><div class="trainer-role">Masažuotojas</div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="duk" class="section">
+  <div class="container faq">
+    <div class="faq-head">
+      <p class="eyebrow">DUK</p>
+      <h2 class="title">Dažni klausimai</h2>
+      <p>Neradai atsakymo? <a href="#kontaktai" class="link-u">Parašyk mums</a></p>
+    </div>
+    <div class="faq-list">
+      <details>
+        <summary>Kada vyksta grupinės treniruotės?<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <p>Grupinės treniruotės vyksta 07:00 ir 12:00. Mėnesio abonementas grupinėms treniruotėms kainuoja 99 €.</p>
+      </details>
+      <details>
+        <summary>Kiek kainuoja asmeninės treniruotės?<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <p>Salės abonementas asmeninėms treniruotėms kainuoja 30 € per mėnesį. Asmeninio trenerio paslaugų kaina individuali – ją aptarsite su pasirinktu treneriu.</p>
+      </details>
+      <details>
+        <summary>Ar galiu sportuoti po 15:00?<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <p>Nuo 15:00 pagrindinėje salėje vyksta sporto komandų treniruotės (krepšinis, tinklinis, rankinis, futbolas), todėl lankytojams salė atvira nuo 06:00 iki 15:00.</p>
+      </details>
+      <details>
+        <summary>Kaip užsiregistruoti masažui?<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <p>Masažui registruokis internetu per Treatwell – masažo skiltyje pasirink procedūrą ir tau patogų laiką.</p>
+      </details>
+      <details>
+        <summary>Ką pasiimti į pirmąją treniruotę?<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <p>Patogią sportinę aprangą, švarią avalynę salei, rankšluostį ir vandens buteliuką.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="kontaktai" class="section light">
+  <div class="container contact">
+    <div class="contact-info">
+      <div>
+        <p class="eyebrow">Kontaktai</p>
+        <h2 class="title">Kur mus rasti</h2>
+      </div>
+      <div class="info-grid">
+        <!-- ADRESAS: įrašykite tikrą adresą -->
+        <div><div class="info-label">Adresas</div><div class="info-value">Gatvės g. 00,<br>Vilnius</div></div>
+        <!-- TELEFONAS: įrašykite tikrą numerį (ir tel: nuorodoje) -->
+        <div><div class="info-label">Susisiek</div><div class="info-value"><a href="tel:+37060000000">+370 600 00000</a><br><a href="mailto:arcvilnius@gmail.com">arcvilnius@gmail.com</a></div></div>
+        <div><div class="info-label">Salė lankytojams</div><div class="info-value">06:00–15:00</div></div>
+        <div><div class="info-label">Komandų treniruotės</div><div class="info-value">Nuo 15:00</div></div>
+      </div>
+      <!-- ŽEMĖLAPIS: čia galima įdėti Google Maps įterpimo kodą -->
+      <div class="map placeholder"><span>Žemėlapis</span></div>
+    </div>
+    <form class="form" id="contact-form">
+      <h3>Registruokis treniruotei</h3>
+      <p>Palik kontaktus – susisieksime ir suderinsime treniruotės laiką.</p>
+      <label>Vardas<input type="text" name="vardas" autocomplete="name" required></label>
+      <label>Telefonas arba el. paštas<input type="text" name="kontaktas" autocomplete="email" required></label>
+      <label>Kas tave domina?
+        <select name="paslauga">
+          <option>Asmeninės treniruotės</option>
+          <option>Grupinės treniruotės</option>
+          <option>Masažas</option>
+          <option>Komandų treniruotės</option>
+        </select>
+      </label>
+      <label>Žinutė<textarea name="zinute" rows="3"></textarea></label>
+      <button type="submit" class="btn">Siųsti užklausą</button>
+      <p class="form-note">Paspaudus mygtuką atsidarys jūsų el. pašto programa su paruoštu laišku – belieka jį išsiųsti.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-top">
+    <div class="footer-brand">
+      <div class="logo"><span class="logo-mark" aria-hidden="true"></span><span class="logo-text">ARC</span><span class="logo-sub">Atletinio rengimo<br>centras</span></div>
+      <p>Sporto klubas Vilniuje, kuriame stiprėji kiekvieną dieną.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Svetainės nuorodos">
+      <div class="footer-col"><span>Klubas</span><a href="#treniruotes">Treniruotės</a><a href="#tvarkarastis">Tvarkaraštis</a><a href="#komandoms">Komandoms</a><a href="#kainos">Kainos</a><a href="#masazas">Masažas</a></div>
+      <div class="footer-col"><span>Informacija</span><a href="#apie">Apie mus</a><a href="#treneriai">Treneriai</a><a href="#duk">DUK</a><a href="#kontaktai">Kontaktai</a></div>
+      <!-- SOCIALINIAI TINKLAI: href pakeiskite savo puslapių nuorodomis -->
+      <div class="footer-col"><span>Sek mus</span><a href="#top">Facebook</a><a href="#top">Instagram</a></div>
+    </nav>
+  </div>
+  <div class="container footer-bottom">© <span id="year">2026</span> Atletinio Rengimo Centras. Visos teisės saugomos.</div>
+</footer>
+
+<script>
+(function () {
+  var burger = document.querySelector('.burger');
+  var mobileNav = document.getElementById('mobile-nav');
+  function setMenu(open) {
+    mobileNav.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+  burger.addEventListener('click', function () {
+    setMenu(!mobileNav.classList.contains('open'));
+  });
+  mobileNav.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () { setMenu(false); });
+  });
+
+  // Kontaktų forma: kol nėra serverio formoms, atidaro el. laišką su užpildytais duomenimis
+  var form = document.getElementById('contact-form');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var d = new FormData(form);
+    var subject = 'Užklausa iš svetainės: ' + d.get('paslauga');
+    var body = 'Vardas: ' + d.get('vardas') + '\n' +
+               'Kontaktai: ' + d.get('kontaktas') + '\n' +
+               'Domina: ' + d.get('paslauga') + '\n\n' +
+               (d.get('zinute') || '');
+    window.location.href = 'mailto:arcvilnius@gmail.com?subject=' +
+      encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  });
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
