@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ARC – Atletinio rengimo centras Vilniuje</title>
-<meta name="description" content="ARC – Atletinio rengimo centras Vilniuje: asmeninės ir grupinės treniruotės su treneriu, atletinis rengimas komandoms ir masažas visiems norintiems.">
+<meta name="description" content="ARC – Atletinio rengimo centras Vilniuje: asmeninės treniruotės su treneriu, grupinės treniruotės, atletinis rengimas komandoms ir masažas visiems norintiems.">
 <meta name="theme-color" content="#0F100D">
 <meta property="og:type" content="website">
 <meta property="og:title" content="ARC – Atletinio rengimo centras Vilniuje">
-<meta property="og:description" content="Erdvė tavo progresui: ARC Personal, ARC Teams ir ARC Recovery vienoje vietoje.">
+<meta property="og:description" content="Erdvė tavo progresui: ARC Personal, ARC Groups, ARC Teams ir ARC Recovery vienoje vietoje.">
 <meta property="og:locale" content="lt_LT">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%22277.0 -377.7 1257.0 1257.0%22%3E%3Crect x=%22277.0%22 y=%22-377.7%22 width=%221257.0%22 height=%221257.0%22 rx=%22226.3%22 fill=%22%230F100D%22/%3E%3Cpath fill=%22%23E60721%22 d=%22M375 360L467 360L612.3 141.5L520.3 141.5Z%22/%3E%3Cpath fill=%22%23FFFFFF%22 d=%22M531 360L676.3 141.5L774 141.5L925 360L842.8 360L815.9 321L682 321L716.9 268.5L779.6 268.5L725 189.5L611.6 360ZM1095 360L1000 360L903.5 238.5L1038 238.5A22.5 22.5 0 0 0 1038 193.5L868 193.5L832 141.5L1060 141.5A66 66 0 0 1 1126 207.5L1126 224A66 66 0 0 1 1060 290L1031.4 290ZM1436 141.5L1401.4 193.5L1228.5 193.5A24 24 0 0 0 1204.5 217.5L1204.5 284A24 24 0 0 0 1228.5 308L1415 308L1380.4 360L1204.5 360A64 64 0 0 1 1140.5 296L1140.5 205.5A64 64 0 0 1 1204.5 141.5Z%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -72,7 +72,7 @@ section[id]{scroll-margin-top:72px}
 .logo-mark{width:118px}
 .logo-sub{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;line-height:1.3;color:var(--muted);padding-left:14px;border-left:1px solid var(--line2)}
 .logo-city{color:var(--accent)}
-.nav{display:flex;gap:26px;font-size:15px;font-weight:500;color:var(--soft)}
+.nav{display:flex;gap:22px;font-size:15px;font-weight:500;color:var(--soft)}
 .nav a:hover{color:#fff}
 .nav b{font-weight:700;color:#fff}
 .header-actions{display:flex;align-items:center;gap:12px}
@@ -83,6 +83,7 @@ section[id]{scroll-margin-top:72px}
 .mobile-nav .btn{margin-top:18px;border-bottom:0}
 @media (max-width:1180px){.nav,.header-cta{display:none}.burger{display:inline-flex}}
 @media (max-width:480px){.header-row .logo-sub{display:none}}
+@media (min-width:1181px) and (max-width:1399px){.header-row .logo-sub{display:none}}
 @media (min-width:1181px){.mobile-nav.open{display:none}}
 
 /* Pagrindinis blokas */
@@ -102,11 +103,11 @@ section[id]{scroll-margin-top:72px}
 .hero-card strong{display:block;margin-top:2px;font-family:var(--display);font-size:26px;font-weight:700}
 
 /* Kryptys */
-.dirs{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
-.dir{position:relative;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:40px 30px 28px;display:flex;flex-direction:column;gap:20px;transition:border-color .15s}
+.dirs{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(255px,1fr))}
+.dir{position:relative;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:38px 26px 26px;display:flex;flex-direction:column;gap:20px;transition:border-color .15s}
 .dir::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--c)}
 .dir:hover{border-color:var(--line2)}
-.dir .lockup{width:230px;max-width:100%}
+.dir .lockup{width:100%;max-width:230px}
 .dir p{margin:0;font-size:16px;line-height:1.6;color:var(--muted2)}
 .dir-meta{display:flex;flex-wrap:wrap;gap:8px}
 .dir-more{margin-top:auto;padding-top:18px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;font-weight:600}
@@ -129,6 +130,12 @@ section[id]{scroll-margin-top:72px}
 .formats{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));align-items:stretch}
 .fcard{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:18px}
 .fcard.hl{border-color:var(--accent)}
+.light .fcard{background:var(--bg);border-color:var(--bg);color:var(--text)}
+.tcard{background:#fff;border:1px solid #DEDDD6;border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:14px}
+.tcard-time{font-family:var(--display);font-weight:800;font-size:76px;line-height:.9;color:var(--accent)}
+.tcard h3{margin:0;font-family:var(--display);font-weight:700;font-size:30px;line-height:1;text-transform:uppercase}
+.tcard p{margin:0;font-size:16px;line-height:1.6;color:var(--ink-body)}
+.tcard .btn{margin-top:auto;width:100%;min-height:50px}
 .fcard h3{margin:0;font-family:var(--display);font-weight:700;font-size:30px;line-height:1;text-transform:uppercase}
 .when{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
 .when::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
@@ -140,9 +147,6 @@ section[id]{scroll-margin-top:72px}
 .features li{display:flex;gap:10px}
 .features svg{flex:none;margin-top:1px;color:var(--accent)}
 .fcard .btn{margin-top:auto;width:100%;min-height:50px}
-.strip{margin-top:20px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 32px;padding:24px 32px;border:1px dashed var(--line2);border-radius:20px}
-.strip h3{margin:0;min-width:200px;font-family:var(--display);font-weight:700;font-size:28px;text-transform:uppercase}
-.strip p{margin:0;flex:1 1 380px;font-size:15px;line-height:1.6;color:var(--muted)}
 
 /* Dienos ritmas */
 .day{padding:32px;border:1px solid var(--line);border-radius:20px;background:var(--surface)}
@@ -173,7 +177,7 @@ section[id]{scroll-margin-top:72px}
 .join-cta{margin-top:28px}
 
 /* Žmonės */
-.people{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.people{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
 .person{display:flex;flex-direction:column;gap:14px}
 .person .photo{aspect-ratio:4/5;border-radius:18px}
 .person-name{font-family:var(--display);font-weight:700;font-size:26px;text-transform:uppercase}
@@ -289,12 +293,11 @@ body.modal-open{overflow:hidden}
   .person .photo{border-radius:14px}
   .person-name{font-size:21px}
   .person-role,.person-desc{font-size:14px}
-  .strip{padding:22px 20px}
 }
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><path id="arc-slash" d="M375 360L467 360L612.3 141.5L520.3 141.5Z"/><path id="arc-letters" d="M531 360L676.3 141.5L774 141.5L925 360L842.8 360L815.9 321L682 321L716.9 268.5L779.6 268.5L725 189.5L611.6 360ZM1095 360L1000 360L903.5 238.5L1038 238.5A22.5 22.5 0 0 0 1038 193.5L868 193.5L832 141.5L1060 141.5A66 66 0 0 1 1126 207.5L1126 224A66 66 0 0 1 1060 290L1031.4 290ZM1436 141.5L1401.4 193.5L1228.5 193.5A24 24 0 0 0 1204.5 217.5L1204.5 284A24 24 0 0 0 1228.5 308L1415 308L1380.4 360L1204.5 360A64 64 0 0 1 1140.5 296L1140.5 205.5A64 64 0 0 1 1204.5 141.5Z"/><path id="arc-w-vilnius" d="M375 422H503V430H375ZM1287 422H1415V430H1287ZM572.7 450 550 397H566.2L585.3 442.9H575.7L595.3 397H610.1L587.4 450ZM675.3 450V397H690.3V450ZM761.9 450V397H776.9V438.1H802.1V450ZM869 450V397H881.3L910.5 432.3H904.7V397H919.4V450H907L877.8 414.7H883.7V450ZM990.9 450V397H1005.9V450ZM1101.9 451Q1090.2 451 1083.6 444.6Q1077 438.2 1077 426.4V397H1092V425.9Q1092 432.8 1094.7 435.7Q1097.4 438.7 1102 438.7Q1106.8 438.7 1109.4 435.7Q1112 432.8 1112 425.9V397H1126.8V426.4Q1126.8 438.2 1120.2 444.6Q1113.6 451 1101.9 451ZM1216.5 451Q1210 451 1203.9 449.4Q1197.9 447.8 1194.2 445.3L1199.1 434.2Q1202.7 436.5 1207.3 437.9Q1212 439.4 1216.6 439.4Q1219.7 439.4 1221.6 438.8Q1223.4 438.3 1224.3 437.3Q1225.2 436.3 1225.2 435.1Q1225.2 433.3 1223.5 432.2Q1221.9 431.2 1219.2 430.5Q1216.6 429.8 1213.4 429.1Q1210.2 428.4 1206.9 427.4Q1203.7 426.3 1201 424.6Q1198.4 422.9 1196.7 420.1Q1195.1 417.3 1195.1 413.1Q1195.1 408.4 1197.7 404.5Q1200.3 400.6 1205.5 398.3Q1210.7 396 1218.6 396Q1223.8 396 1228.8 397.1Q1233.8 398.3 1237.8 400.6L1233.2 411.7Q1229.4 409.6 1225.7 408.6Q1222 407.6 1218.5 407.6Q1215.4 407.6 1213.5 408.3Q1211.6 408.9 1210.8 410Q1209.9 411 1209.9 412.3Q1209.9 414.1 1211.6 415.1Q1213.2 416.1 1215.9 416.8Q1218.5 417.4 1221.8 418.1Q1225 418.8 1228.2 419.8Q1231.4 420.8 1234.1 422.5Q1236.7 424.2 1238.4 427Q1240 429.8 1240 433.9Q1240 438.6 1237.4 442.5Q1234.8 446.3 1229.6 448.7Q1224.4 451 1216.5 451Z"/><path id="arc-w-personal" d="M375 422H498V430H375ZM1292 422H1415V430H1292ZM545 450V397H569.2Q576.5 397 581.7 399.4Q587 401.7 589.9 406.1Q592.8 410.6 592.8 416.6Q592.8 422.6 589.9 427Q587 431.4 581.7 433.8Q576.5 436.2 569.2 436.2H553.3L560 429.6V450ZM560 431.3 553.3 424.3H568.3Q573 424.3 575.3 422.3Q577.6 420.2 577.6 416.6Q577.6 412.9 575.3 410.9Q573 408.8 568.3 408.8H553.3L560 401.9ZM638.4 450V397H679.9V408.6H653.2V438.4H681V450ZM652.2 428.7V417.5H676.8V428.7ZM727 450V397H750.6Q762.2 397 768.5 402.2Q774.7 407.5 774.7 416.6Q774.7 422.6 771.8 427Q769 431.3 763.7 433.6Q758.4 435.9 751.1 435.9H735.3L742 429.6V450ZM759.7 450 746.5 430.7H762.5L775.8 450ZM742 431.3 735.3 424.3H750.3Q754.9 424.3 757.3 422.3Q759.6 420.2 759.6 416.6Q759.6 412.9 757.3 410.9Q754.9 408.8 750.3 408.8H735.3L742 401.9ZM839.2 451Q832.7 451 826.7 449.4Q820.6 447.8 816.9 445.3L821.8 434.2Q825.4 436.5 830 437.9Q834.7 439.4 839.3 439.4Q842.4 439.4 844.3 438.8Q846.1 438.3 847 437.3Q847.9 436.3 847.9 435.1Q847.9 433.3 846.3 432.2Q844.6 431.2 841.9 430.5Q839.3 429.8 836.1 429.1Q832.9 428.4 829.7 427.4Q826.4 426.3 823.8 424.6Q821.1 422.9 819.4 420.1Q817.8 417.3 817.8 413.1Q817.8 408.4 820.4 404.5Q823 400.6 828.2 398.3Q833.4 396 841.3 396Q846.5 396 851.5 397.1Q856.5 398.3 860.5 400.6L855.9 411.7Q852.1 409.6 848.4 408.6Q844.7 407.6 841.2 407.6Q838.1 407.6 836.2 408.3Q834.3 408.9 833.5 410Q832.6 411 832.6 412.3Q832.6 414.1 834.3 415.1Q835.9 416.1 838.6 416.8Q841.2 417.4 844.5 418.1Q847.7 418.8 850.9 419.8Q854.1 420.8 856.8 422.5Q859.4 424.2 861.1 427Q862.7 429.8 862.7 433.9Q862.7 438.6 860.1 442.5Q857.5 446.3 852.3 448.7Q847.1 451 839.2 451ZM934 451Q927.6 451 922.2 449Q916.8 447 912.9 443.2Q908.9 439.5 906.7 434.5Q904.5 429.4 904.5 423.5Q904.5 417.5 906.7 412.5Q908.9 407.5 912.9 403.8Q916.8 400 922.2 398Q927.6 396 933.9 396Q940.3 396 945.7 398Q951.1 400 955 403.8Q959 407.5 961.2 412.5Q963.4 417.5 963.4 423.5Q963.4 429.5 961.2 434.5Q959 439.5 955 443.3Q951.1 447 945.7 449Q940.3 451 934 451ZM933.9 438.7Q937 438.7 939.6 437.6Q942.2 436.5 944.1 434.5Q946.1 432.5 947.1 429.7Q948.2 426.9 948.2 423.5Q948.2 420 947.1 417.3Q946.1 414.5 944.1 412.5Q942.2 410.5 939.6 409.4Q937 408.3 933.9 408.3Q930.9 408.3 928.3 409.4Q925.7 410.5 923.8 412.5Q921.8 414.5 920.7 417.3Q919.6 420.1 919.6 423.5Q919.6 426.9 920.7 429.7Q921.8 432.5 923.7 434.5Q925.7 436.5 928.3 437.6Q930.9 438.7 933.9 438.7ZM1008.9 450V397H1021.3L1050.5 432.3H1044.6V397H1059.3V450H1047L1017.8 414.7H1023.6V450ZM1101.2 450 1124.6 397H1139.4L1162.8 450H1147.2L1128.9 404.3H1134.8L1116.5 450ZM1114 439.7 1117.9 428.6H1143.7L1147.6 439.7ZM1204.7 450V397H1219.7V438.1H1245V450Z"/><path id="arc-w-teams" d="M375 422H587.3V430H375ZM1202.7 422H1415V430H1202.7ZM650.5 450V408.9H634.3V397H681.8V408.9H665.5V450ZM748.3 450V397H789.8V408.6H763.1V438.4H790.8V450ZM762 428.7V417.5H786.6V428.7ZM853.7 450 877.1 397H891.9L915.3 450H899.7L881.4 404.3H887.3L869 450ZM866.5 439.7 870.3 428.6H896.2L900.1 439.7ZM980.5 450V397H992.8L1014.7 433.1H1008.2L1029.6 397H1042L1042.1 450H1028.3L1028.2 418H1030.5L1014.6 444.8H1007.9L991.5 418H994.3V450ZM1132.2 451Q1125.7 451 1119.7 449.4Q1113.7 447.8 1109.9 445.3L1114.8 434.2Q1118.4 436.5 1123.1 437.9Q1127.7 439.4 1132.3 439.4Q1135.4 439.4 1137.3 438.8Q1139.2 438.3 1140 437.3Q1140.9 436.3 1140.9 435.1Q1140.9 433.3 1139.3 432.2Q1137.6 431.2 1135 430.5Q1132.3 429.8 1129.1 429.1Q1125.9 428.4 1122.7 427.4Q1119.4 426.3 1116.8 424.6Q1114.1 422.9 1112.5 420.1Q1110.8 417.3 1110.8 413.1Q1110.8 408.4 1113.4 404.5Q1116 400.6 1121.2 398.3Q1126.5 396 1134.3 396Q1139.5 396 1144.5 397.1Q1149.6 398.3 1153.5 400.6L1148.9 411.7Q1145.1 409.6 1141.4 408.6Q1137.7 407.6 1134.2 407.6Q1131.1 407.6 1129.2 408.3Q1127.3 408.9 1126.5 410Q1125.7 411 1125.7 412.3Q1125.7 414.1 1127.3 415.1Q1128.9 416.1 1131.6 416.8Q1134.3 417.4 1137.5 418.1Q1140.7 418.8 1143.9 419.8Q1147.1 420.8 1149.8 422.5Q1152.5 424.2 1154.1 427Q1155.7 429.8 1155.7 433.9Q1155.7 438.6 1153.1 442.5Q1150.5 446.3 1145.3 448.7Q1140.1 451 1132.2 451Z"/><path id="arc-w-recovery" d="M375 422H498V430H375ZM1292 422H1415V430H1292ZM545 450V397H568.7Q580.3 397 586.5 402.2Q592.8 407.5 592.8 416.6Q592.8 422.6 589.9 427Q587 431.3 581.7 433.6Q576.5 435.9 569.2 435.9H553.3L560 429.6V450ZM577.8 450 564.6 430.7H580.5L593.8 450ZM560 431.3 553.3 424.3H568.3Q573 424.3 575.3 422.3Q577.6 420.2 577.6 416.6Q577.6 412.9 575.3 410.9Q573 408.8 568.3 408.8H553.3L560 401.9ZM638.2 450V397H679.7V408.6H653V438.4H680.7V450ZM651.9 428.7V417.5H676.6V428.7ZM752.6 451Q746.4 451 741 449Q735.7 447 731.8 443.3Q727.9 439.6 725.7 434.6Q723.5 429.6 723.5 423.5Q723.5 417.4 725.7 412.4Q727.9 407.4 731.8 403.7Q735.7 400 741.1 398Q746.4 396 752.6 396Q760 396 765.8 398.5Q771.6 401.1 775.4 405.9L765.9 414.6Q763.4 411.5 760.3 409.9Q757.2 408.3 753.4 408.3Q750.1 408.3 747.4 409.4Q744.7 410.5 742.8 412.5Q740.8 414.5 739.7 417.3Q738.6 420.1 738.6 423.5Q738.6 426.9 739.7 429.7Q740.8 432.5 742.8 434.5Q744.7 436.5 747.4 437.6Q750.1 438.7 753.4 438.7Q757.2 438.7 760.3 437.1Q763.4 435.5 765.9 432.4L775.4 441.1Q771.6 445.9 765.8 448.5Q760 451 752.6 451ZM845.4 451Q839.1 451 833.7 449Q828.3 447 824.3 443.2Q820.4 439.5 818.2 434.5Q816 429.4 816 423.5Q816 417.5 818.2 412.5Q820.4 407.5 824.3 403.8Q828.3 400 833.7 398Q839 396 845.4 396Q851.8 396 857.2 398Q862.5 400 866.5 403.8Q870.4 407.5 872.6 412.5Q874.8 417.5 874.8 423.5Q874.8 429.5 872.6 434.5Q870.4 439.5 866.5 443.3Q862.5 447 857.2 449Q851.8 451 845.4 451ZM845.4 438.7Q848.4 438.7 851 437.6Q853.6 436.5 855.6 434.5Q857.5 432.5 858.6 429.7Q859.7 426.9 859.7 423.5Q859.7 420 858.6 417.3Q857.5 414.5 855.6 412.5Q853.6 410.5 851 409.4Q848.4 408.3 845.4 408.3Q842.4 408.3 839.8 409.4Q837.2 410.5 835.2 412.5Q833.3 414.5 832.2 417.3Q831.1 420.1 831.1 423.5Q831.1 426.9 832.2 429.7Q833.3 432.5 835.2 434.5Q837.2 436.5 839.8 437.6Q842.4 438.7 845.4 438.7ZM936.2 450 913.5 397H929.7L948.8 442.9H939.3L958.8 397H973.6L951 450ZM1015.1 450V397H1056.6V408.6H1029.9V438.4H1057.6V450ZM1028.8 428.7V417.5H1053.4V428.7ZM1103.1 450V397H1126.8Q1138.4 397 1144.7 402.2Q1150.9 407.5 1150.9 416.6Q1150.9 422.6 1148 427Q1145.2 431.3 1139.9 433.6Q1134.6 435.9 1127.3 435.9H1111.5L1118.1 429.6V450ZM1135.9 450 1122.7 430.7H1138.7L1152 450ZM1118.1 431.3 1111.5 424.3H1126.4Q1131.1 424.3 1133.5 422.3Q1135.8 420.2 1135.8 416.6Q1135.8 412.9 1133.5 410.9Q1131.1 408.8 1126.4 408.8H1111.5L1118.1 401.9ZM1209.7 450V427.6L1213.2 436.6L1189.5 397H1205.3L1222.4 425.7H1213.2L1230.4 397H1245L1221.4 436.6L1224.7 427.6V450Z"/><symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol></defs></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><path id="arc-slash" d="M375 360L467 360L612.3 141.5L520.3 141.5Z"/><path id="arc-letters" d="M531 360L676.3 141.5L774 141.5L925 360L842.8 360L815.9 321L682 321L716.9 268.5L779.6 268.5L725 189.5L611.6 360ZM1095 360L1000 360L903.5 238.5L1038 238.5A22.5 22.5 0 0 0 1038 193.5L868 193.5L832 141.5L1060 141.5A66 66 0 0 1 1126 207.5L1126 224A66 66 0 0 1 1060 290L1031.4 290ZM1436 141.5L1401.4 193.5L1228.5 193.5A24 24 0 0 0 1204.5 217.5L1204.5 284A24 24 0 0 0 1228.5 308L1415 308L1380.4 360L1204.5 360A64 64 0 0 1 1140.5 296L1140.5 205.5A64 64 0 0 1 1204.5 141.5Z"/><path id="arc-w-vilnius" d="M375 422H503V430H375ZM1287 422H1415V430H1287ZM572.7 450 550 397H566.2L585.3 442.9H575.7L595.3 397H610.1L587.4 450ZM675.3 450V397H690.3V450ZM761.9 450V397H776.9V438.1H802.1V450ZM869 450V397H881.3L910.5 432.3H904.7V397H919.4V450H907L877.8 414.7H883.7V450ZM990.9 450V397H1005.9V450ZM1101.9 451Q1090.2 451 1083.6 444.6Q1077 438.2 1077 426.4V397H1092V425.9Q1092 432.8 1094.7 435.7Q1097.4 438.7 1102 438.7Q1106.8 438.7 1109.4 435.7Q1112 432.8 1112 425.9V397H1126.8V426.4Q1126.8 438.2 1120.2 444.6Q1113.6 451 1101.9 451ZM1216.5 451Q1210 451 1203.9 449.4Q1197.9 447.8 1194.2 445.3L1199.1 434.2Q1202.7 436.5 1207.3 437.9Q1212 439.4 1216.6 439.4Q1219.7 439.4 1221.6 438.8Q1223.4 438.3 1224.3 437.3Q1225.2 436.3 1225.2 435.1Q1225.2 433.3 1223.5 432.2Q1221.9 431.2 1219.2 430.5Q1216.6 429.8 1213.4 429.1Q1210.2 428.4 1206.9 427.4Q1203.7 426.3 1201 424.6Q1198.4 422.9 1196.7 420.1Q1195.1 417.3 1195.1 413.1Q1195.1 408.4 1197.7 404.5Q1200.3 400.6 1205.5 398.3Q1210.7 396 1218.6 396Q1223.8 396 1228.8 397.1Q1233.8 398.3 1237.8 400.6L1233.2 411.7Q1229.4 409.6 1225.7 408.6Q1222 407.6 1218.5 407.6Q1215.4 407.6 1213.5 408.3Q1211.6 408.9 1210.8 410Q1209.9 411 1209.9 412.3Q1209.9 414.1 1211.6 415.1Q1213.2 416.1 1215.9 416.8Q1218.5 417.4 1221.8 418.1Q1225 418.8 1228.2 419.8Q1231.4 420.8 1234.1 422.5Q1236.7 424.2 1238.4 427Q1240 429.8 1240 433.9Q1240 438.6 1237.4 442.5Q1234.8 446.3 1229.6 448.7Q1224.4 451 1216.5 451Z"/><path id="arc-w-personal" d="M375 422H498V430H375ZM1292 422H1415V430H1292ZM545 450V397H569.2Q576.5 397 581.7 399.4Q587 401.7 589.9 406.1Q592.8 410.6 592.8 416.6Q592.8 422.6 589.9 427Q587 431.4 581.7 433.8Q576.5 436.2 569.2 436.2H553.3L560 429.6V450ZM560 431.3 553.3 424.3H568.3Q573 424.3 575.3 422.3Q577.6 420.2 577.6 416.6Q577.6 412.9 575.3 410.9Q573 408.8 568.3 408.8H553.3L560 401.9ZM638.4 450V397H679.9V408.6H653.2V438.4H681V450ZM652.2 428.7V417.5H676.8V428.7ZM727 450V397H750.6Q762.2 397 768.5 402.2Q774.7 407.5 774.7 416.6Q774.7 422.6 771.8 427Q769 431.3 763.7 433.6Q758.4 435.9 751.1 435.9H735.3L742 429.6V450ZM759.7 450 746.5 430.7H762.5L775.8 450ZM742 431.3 735.3 424.3H750.3Q754.9 424.3 757.3 422.3Q759.6 420.2 759.6 416.6Q759.6 412.9 757.3 410.9Q754.9 408.8 750.3 408.8H735.3L742 401.9ZM839.2 451Q832.7 451 826.7 449.4Q820.6 447.8 816.9 445.3L821.8 434.2Q825.4 436.5 830 437.9Q834.7 439.4 839.3 439.4Q842.4 439.4 844.3 438.8Q846.1 438.3 847 437.3Q847.9 436.3 847.9 435.1Q847.9 433.3 846.3 432.2Q844.6 431.2 841.9 430.5Q839.3 429.8 836.1 429.1Q832.9 428.4 829.7 427.4Q826.4 426.3 823.8 424.6Q821.1 422.9 819.4 420.1Q817.8 417.3 817.8 413.1Q817.8 408.4 820.4 404.5Q823 400.6 828.2 398.3Q833.4 396 841.3 396Q846.5 396 851.5 397.1Q856.5 398.3 860.5 400.6L855.9 411.7Q852.1 409.6 848.4 408.6Q844.7 407.6 841.2 407.6Q838.1 407.6 836.2 408.3Q834.3 408.9 833.5 410Q832.6 411 832.6 412.3Q832.6 414.1 834.3 415.1Q835.9 416.1 838.6 416.8Q841.2 417.4 844.5 418.1Q847.7 418.8 850.9 419.8Q854.1 420.8 856.8 422.5Q859.4 424.2 861.1 427Q862.7 429.8 862.7 433.9Q862.7 438.6 860.1 442.5Q857.5 446.3 852.3 448.7Q847.1 451 839.2 451ZM934 451Q927.6 451 922.2 449Q916.8 447 912.9 443.2Q908.9 439.5 906.7 434.5Q904.5 429.4 904.5 423.5Q904.5 417.5 906.7 412.5Q908.9 407.5 912.9 403.8Q916.8 400 922.2 398Q927.6 396 933.9 396Q940.3 396 945.7 398Q951.1 400 955 403.8Q959 407.5 961.2 412.5Q963.4 417.5 963.4 423.5Q963.4 429.5 961.2 434.5Q959 439.5 955 443.3Q951.1 447 945.7 449Q940.3 451 934 451ZM933.9 438.7Q937 438.7 939.6 437.6Q942.2 436.5 944.1 434.5Q946.1 432.5 947.1 429.7Q948.2 426.9 948.2 423.5Q948.2 420 947.1 417.3Q946.1 414.5 944.1 412.5Q942.2 410.5 939.6 409.4Q937 408.3 933.9 408.3Q930.9 408.3 928.3 409.4Q925.7 410.5 923.8 412.5Q921.8 414.5 920.7 417.3Q919.6 420.1 919.6 423.5Q919.6 426.9 920.7 429.7Q921.8 432.5 923.7 434.5Q925.7 436.5 928.3 437.6Q930.9 438.7 933.9 438.7ZM1008.9 450V397H1021.3L1050.5 432.3H1044.6V397H1059.3V450H1047L1017.8 414.7H1023.6V450ZM1101.2 450 1124.6 397H1139.4L1162.8 450H1147.2L1128.9 404.3H1134.8L1116.5 450ZM1114 439.7 1117.9 428.6H1143.7L1147.6 439.7ZM1204.7 450V397H1219.7V438.1H1245V450Z"/><path id="arc-w-groups" d="M375 422H526.5V430H375ZM1263.5 422H1415V430H1263.5ZM602.7 451Q596.3 451 591 449Q585.7 447 581.7 443.3Q577.8 439.6 575.6 434.6Q573.5 429.6 573.5 423.5Q573.5 417.4 575.6 412.4Q577.8 407.4 581.8 403.7Q585.7 400 591.1 398Q596.5 396 603 396Q610.5 396 616.4 398.4Q622.3 400.9 626.2 405.6L616.6 414.2Q613.9 411.3 610.7 409.8Q607.6 408.3 603.7 408.3Q600.3 408.3 597.5 409.4Q594.8 410.5 592.8 412.5Q590.8 414.5 589.7 417.3Q588.6 420 588.6 423.5Q588.6 426.8 589.7 429.6Q590.8 432.4 592.8 434.5Q594.8 436.5 597.5 437.6Q600.2 438.7 603.6 438.7Q606.9 438.7 610.1 437.6Q613.2 436.5 616.5 433.8L624.9 444.3Q620.4 447.6 614.4 449.3Q608.5 451 602.7 451ZM624.9 444.3 611.6 442.4V422.4H624.9ZM695.4 450V397H719.1Q730.7 397 736.9 402.2Q743.2 407.5 743.2 416.6Q743.2 422.6 740.3 427Q737.4 431.3 732.1 433.6Q726.9 435.9 719.6 435.9H703.7L710.4 429.6V450ZM728.2 450 715 430.7H730.9L744.2 450ZM710.4 431.3 703.7 424.3H718.7Q723.4 424.3 725.7 422.3Q728 420.2 728 416.6Q728 412.9 725.7 410.9Q723.4 408.8 718.7 408.8H703.7L710.4 401.9ZM839.1 451Q832.7 451 827.3 449Q821.9 447 818 443.2Q814 439.5 811.8 434.5Q809.6 429.4 809.6 423.5Q809.6 417.5 811.8 412.5Q814 407.5 818 403.8Q821.9 400 827.3 398Q832.7 396 839 396Q845.4 396 850.8 398Q856.2 400 860.1 403.8Q864.1 407.5 866.3 412.5Q868.5 417.5 868.5 423.5Q868.5 429.5 866.3 434.5Q864.1 439.5 860.1 443.3Q856.2 447 850.8 449Q845.4 451 839.1 451ZM839 438.7Q842.1 438.7 844.7 437.6Q847.3 436.5 849.2 434.5Q851.2 432.5 852.2 429.7Q853.3 426.9 853.3 423.5Q853.3 420 852.3 417.3Q851.2 414.5 849.2 412.5Q847.3 410.5 844.7 409.4Q842.1 408.3 839.1 408.3Q836 408.3 833.4 409.4Q830.8 410.5 828.9 412.5Q826.9 414.5 825.8 417.3Q824.7 420.1 824.7 423.5Q824.7 426.9 825.8 429.7Q826.9 432.5 828.9 434.5Q830.8 436.5 833.4 437.6Q836 438.7 839 438.7ZM961.7 451Q950 451 943.4 444.6Q936.9 438.2 936.9 426.4V397H951.9V425.9Q951.9 432.8 954.5 435.7Q957.2 438.7 961.9 438.7Q966.6 438.7 969.2 435.7Q971.9 432.8 971.9 425.9V397H986.6V426.4Q986.6 438.2 980 444.6Q973.5 451 961.7 451ZM1057.7 450V397H1081.9Q1089.2 397 1094.5 399.4Q1099.8 401.7 1102.6 406.1Q1105.5 410.6 1105.5 416.6Q1105.5 422.6 1102.6 427Q1099.8 431.4 1094.5 433.8Q1089.2 436.2 1081.9 436.2H1066.1L1072.7 429.6V450ZM1072.7 431.3 1066.1 424.3H1081Q1085.7 424.3 1088 422.3Q1090.4 420.2 1090.4 416.6Q1090.4 412.9 1088 410.9Q1085.7 408.8 1081 408.8H1066.1L1072.7 401.9ZM1193 451Q1186.5 451 1180.5 449.4Q1174.5 447.8 1170.7 445.3L1175.6 434.2Q1179.2 436.5 1183.9 437.9Q1188.5 439.4 1193.1 439.4Q1196.2 439.4 1198.1 438.8Q1200 438.3 1200.8 437.3Q1201.7 436.3 1201.7 435.1Q1201.7 433.3 1200.1 432.2Q1198.4 431.2 1195.8 430.5Q1193.1 429.8 1189.9 429.1Q1186.7 428.4 1183.5 427.4Q1180.3 426.3 1177.6 424.6Q1174.9 422.9 1173.3 420.1Q1171.6 417.3 1171.6 413.1Q1171.6 408.4 1174.2 404.5Q1176.8 400.6 1182.1 398.3Q1187.3 396 1195.1 396Q1200.3 396 1205.3 397.1Q1210.4 398.3 1214.3 400.6L1209.7 411.7Q1205.9 409.6 1202.2 408.6Q1198.5 407.6 1195 407.6Q1191.9 407.6 1190 408.3Q1188.1 408.9 1187.3 410Q1186.5 411 1186.5 412.3Q1186.5 414.1 1188.1 415.1Q1189.7 416.1 1192.4 416.8Q1195.1 417.4 1198.3 418.1Q1201.5 418.8 1204.7 419.8Q1207.9 420.8 1210.6 422.5Q1213.3 424.2 1214.9 427Q1216.5 429.8 1216.5 433.9Q1216.5 438.6 1213.9 442.5Q1211.3 446.3 1206.1 448.7Q1200.9 451 1193 451Z"/><path id="arc-w-teams" d="M375 422H587.3V430H375ZM1202.7 422H1415V430H1202.7ZM650.5 450V408.9H634.3V397H681.8V408.9H665.5V450ZM748.3 450V397H789.8V408.6H763.1V438.4H790.8V450ZM762 428.7V417.5H786.6V428.7ZM853.7 450 877.1 397H891.9L915.3 450H899.7L881.4 404.3H887.3L869 450ZM866.5 439.7 870.3 428.6H896.2L900.1 439.7ZM980.5 450V397H992.8L1014.7 433.1H1008.2L1029.6 397H1042L1042.1 450H1028.3L1028.2 418H1030.5L1014.6 444.8H1007.9L991.5 418H994.3V450ZM1132.2 451Q1125.7 451 1119.7 449.4Q1113.7 447.8 1109.9 445.3L1114.8 434.2Q1118.4 436.5 1123.1 437.9Q1127.7 439.4 1132.3 439.4Q1135.4 439.4 1137.3 438.8Q1139.2 438.3 1140 437.3Q1140.9 436.3 1140.9 435.1Q1140.9 433.3 1139.3 432.2Q1137.6 431.2 1135 430.5Q1132.3 429.8 1129.1 429.1Q1125.9 428.4 1122.7 427.4Q1119.4 426.3 1116.8 424.6Q1114.1 422.9 1112.5 420.1Q1110.8 417.3 1110.8 413.1Q1110.8 408.4 1113.4 404.5Q1116 400.6 1121.2 398.3Q1126.5 396 1134.3 396Q1139.5 396 1144.5 397.1Q1149.6 398.3 1153.5 400.6L1148.9 411.7Q1145.1 409.6 1141.4 408.6Q1137.7 407.6 1134.2 407.6Q1131.1 407.6 1129.2 408.3Q1127.3 408.9 1126.5 410Q1125.7 411 1125.7 412.3Q1125.7 414.1 1127.3 415.1Q1128.9 416.1 1131.6 416.8Q1134.3 417.4 1137.5 418.1Q1140.7 418.8 1143.9 419.8Q1147.1 420.8 1149.8 422.5Q1152.5 424.2 1154.1 427Q1155.7 429.8 1155.7 433.9Q1155.7 438.6 1153.1 442.5Q1150.5 446.3 1145.3 448.7Q1140.1 451 1132.2 451Z"/><path id="arc-w-recovery" d="M375 422H498V430H375ZM1292 422H1415V430H1292ZM545 450V397H568.7Q580.3 397 586.5 402.2Q592.8 407.5 592.8 416.6Q592.8 422.6 589.9 427Q587 431.3 581.7 433.6Q576.5 435.9 569.2 435.9H553.3L560 429.6V450ZM577.8 450 564.6 430.7H580.5L593.8 450ZM560 431.3 553.3 424.3H568.3Q573 424.3 575.3 422.3Q577.6 420.2 577.6 416.6Q577.6 412.9 575.3 410.9Q573 408.8 568.3 408.8H553.3L560 401.9ZM638.2 450V397H679.7V408.6H653V438.4H680.7V450ZM651.9 428.7V417.5H676.6V428.7ZM752.6 451Q746.4 451 741 449Q735.7 447 731.8 443.3Q727.9 439.6 725.7 434.6Q723.5 429.6 723.5 423.5Q723.5 417.4 725.7 412.4Q727.9 407.4 731.8 403.7Q735.7 400 741.1 398Q746.4 396 752.6 396Q760 396 765.8 398.5Q771.6 401.1 775.4 405.9L765.9 414.6Q763.4 411.5 760.3 409.9Q757.2 408.3 753.4 408.3Q750.1 408.3 747.4 409.4Q744.7 410.5 742.8 412.5Q740.8 414.5 739.7 417.3Q738.6 420.1 738.6 423.5Q738.6 426.9 739.7 429.7Q740.8 432.5 742.8 434.5Q744.7 436.5 747.4 437.6Q750.1 438.7 753.4 438.7Q757.2 438.7 760.3 437.1Q763.4 435.5 765.9 432.4L775.4 441.1Q771.6 445.9 765.8 448.5Q760 451 752.6 451ZM845.4 451Q839.1 451 833.7 449Q828.3 447 824.3 443.2Q820.4 439.5 818.2 434.5Q816 429.4 816 423.5Q816 417.5 818.2 412.5Q820.4 407.5 824.3 403.8Q828.3 400 833.7 398Q839 396 845.4 396Q851.8 396 857.2 398Q862.5 400 866.5 403.8Q870.4 407.5 872.6 412.5Q874.8 417.5 874.8 423.5Q874.8 429.5 872.6 434.5Q870.4 439.5 866.5 443.3Q862.5 447 857.2 449Q851.8 451 845.4 451ZM845.4 438.7Q848.4 438.7 851 437.6Q853.6 436.5 855.6 434.5Q857.5 432.5 858.6 429.7Q859.7 426.9 859.7 423.5Q859.7 420 858.6 417.3Q857.5 414.5 855.6 412.5Q853.6 410.5 851 409.4Q848.4 408.3 845.4 408.3Q842.4 408.3 839.8 409.4Q837.2 410.5 835.2 412.5Q833.3 414.5 832.2 417.3Q831.1 420.1 831.1 423.5Q831.1 426.9 832.2 429.7Q833.3 432.5 835.2 434.5Q837.2 436.5 839.8 437.6Q842.4 438.7 845.4 438.7ZM936.2 450 913.5 397H929.7L948.8 442.9H939.3L958.8 397H973.6L951 450ZM1015.1 450V397H1056.6V408.6H1029.9V438.4H1057.6V450ZM1028.8 428.7V417.5H1053.4V428.7ZM1103.1 450V397H1126.8Q1138.4 397 1144.7 402.2Q1150.9 407.5 1150.9 416.6Q1150.9 422.6 1148 427Q1145.2 431.3 1139.9 433.6Q1134.6 435.9 1127.3 435.9H1111.5L1118.1 429.6V450ZM1135.9 450 1122.7 430.7H1138.7L1152 450ZM1118.1 431.3 1111.5 424.3H1126.4Q1131.1 424.3 1133.5 422.3Q1135.8 420.2 1135.8 416.6Q1135.8 412.9 1133.5 410.9Q1131.1 408.8 1126.4 408.8H1111.5L1118.1 401.9ZM1209.7 450V427.6L1213.2 436.6L1189.5 397H1205.3L1222.4 425.7H1213.2L1230.4 397H1245L1221.4 436.6L1224.7 427.6V450Z"/><symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol></defs></svg>
 
 <header class="site-header">
   <div class="container header-row">
@@ -305,6 +308,7 @@ body.modal-open{overflow:hidden}
     <nav class="nav" aria-label="Pagrindinis meniu">
       <a href="#apie">Apie</a>
       <a href="#personal"><b>ARC</b> Personal</a>
+      <a href="#groups"><b>ARC</b> Groups</a>
       <a href="#teams"><b>ARC</b> Teams</a>
       <a href="#recovery"><b>ARC</b> Recovery</a>
       <a href="#duk">DUK</a>
@@ -320,6 +324,7 @@ body.modal-open{overflow:hidden}
   <nav id="mobile-nav" class="mobile-nav" aria-label="Mobilus meniu">
     <a href="#apie">Apie</a>
     <a href="#personal">ARC Personal</a>
+    <a href="#groups">ARC Groups</a>
     <a href="#teams">ARC Teams</a>
     <a href="#recovery">ARC Recovery</a>
     <a href="#duk">DUK</a>
@@ -334,22 +339,22 @@ body.modal-open{overflow:hidden}
   <div class="hero-copy">
     <div class="kicker"><span class="dot"></span>Atletinio rengimo centras · Vilnius</div>
     <h1>Stiprėk<br>kiekvieną<br>dieną<span>.</span></h1>
-    <p class="lead">Treniruotės su treneriu, atletinis rengimas komandoms ir masažas vienoje vietoje. Dirbame profesionaliai, o ateiti gali kiekvienas, nesvarbu, koks tavo pasirengimas.</p>
+    <p class="lead">Asmeninės ir grupinės treniruotės su treneriu, atletinis rengimas komandoms ir masažas vienoje vietoje. Dirbame profesionaliai, o ateiti gali kiekvienas, nesvarbu, koks tavo pasirengimas.</p>
     <div class="btn-row">
       <a href="#kontaktai" class="btn btn-accent" data-book="any">Registruokis <svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
       <a href="#kryptys" class="btn btn-outline">Pasirink kryptį</a>
     </div>
     <div class="facts">
       <div><div class="fact-label">ARC Personal</div><div class="fact-value">06:00–15:00</div></div>
-      <div><div class="fact-label">Grupinės treniruotės</div><div class="fact-value">07:00 ir 12:00</div></div>
+      <div><div class="fact-label">ARC Groups</div><div class="fact-value">07:00 ir 12:00</div></div>
       <div><div class="fact-label">ARC Teams</div><div class="fact-value">Nuo 15:00</div></div>
     </div>
   </div>
   <div class="hero-media placeholder ph-img">
     <img src="sale.jpg" alt="ARC treniruočių salė su jėgos stovais" width="1920" height="1440" fetchpriority="high">
     <div class="hero-card">
-      <div><small>Grupinės treniruotės</small><strong>07:00 ir 12:00</strong></div>
-      <a href="#personal" class="btn btn-accent btn-sm" data-book="group">Registruotis</a>
+      <div><small>ARC Groups · grupinės treniruotės</small><strong>07:00 ir 12:00</strong></div>
+      <a href="#groups" class="btn btn-accent btn-sm" data-book="group">Registruotis</a>
     </div>
   </div>
 </section>
@@ -358,17 +363,23 @@ body.modal-open{overflow:hidden}
   <div class="container">
     <div class="sec-head">
       <div>
-        <p class="eyebrow">Trys kryptys</p>
+        <p class="eyebrow">ARC kryptys</p>
         <h2 class="title">Pasirink savo kryptį</h2>
       </div>
-      <p>Treniruokis su treneriu, atvesk savo komandą arba ateik atsigauti. Kiekviena kryptis turi aiškų kelią, kaip prisijungti.</p>
+      <p>Treniruokis individualiai ar grupėje, atvesk savo komandą arba ateik atsigauti. Kiekviena kryptis turi aiškų kelią, kaip prisijungti.</p>
     </div>
     <div class="dirs">
       <a href="#personal" class="dir" style="--c:var(--accent)">
         <svg class="lockup" width="300" height="91" viewBox="365 131.5 1081 328.5" role="img" aria-label="ARC Personal"><use href="#arc-slash" fill="#E60721"/><use href="#arc-letters" fill="#E60721"/><use href="#arc-w-personal" fill="#E60721"/></svg>
-        <p>Asmeninės ir grupinės treniruotės su treneriu. Ir pradedantiesiems, ir tiems, kurie siekia rimtų tikslų.</p>
-        <div class="dir-meta"><span class="pill">06:00–15:00</span><span class="pill">Grupės 07:00 ir 12:00</span><span class="pill">Nuo 30 €/mėn.</span></div>
-        <span class="dir-more">Rinktis treniruotę <svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></span>
+        <p>Asmeninės treniruotės su treneriu pagal tavo tikslus – ir pradedantiesiems, ir siekiantiems rimtų rezultatų.</p>
+        <div class="dir-meta"><span class="pill">06:00–15:00</span><span class="pill">Nuo 30 €/mėn.</span></div>
+        <span class="dir-more">Asmeninės treniruotės <svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></span>
+      </a>
+      <a href="#groups" class="dir" style="--c:linear-gradient(90deg,var(--accent) 50%,#fff 50%)">
+        <svg class="lockup" width="300" height="91" viewBox="365 131.5 1081 328.5" role="img" aria-label="ARC Groups"><use href="#arc-slash" fill="#E60721"/><use href="#arc-letters" fill="#FFFFFF"/><use href="#arc-w-groups" fill="#E60721"/></svg>
+        <p>Trenerio vedamos treniruotės grupėje – rytą arba per pietus.</p>
+        <div class="dir-meta"><span class="pill">07:00</span><span class="pill">12:00</span><span class="pill">99 €/mėn.</span></div>
+        <span class="dir-more">Prisijunk prie grupės <svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></span>
       </a>
       <a href="#teams" class="dir" style="--c:#fff">
         <svg class="lockup" width="300" height="91" viewBox="365 131.5 1081 328.5" role="img" aria-label="ARC Teams"><use href="#arc-slash" fill="#FFFFFF"/><use href="#arc-letters" fill="#FFFFFF"/><use href="#arc-w-teams" fill="#FFFFFF"/></svg>
@@ -383,6 +394,23 @@ body.modal-open{overflow:hidden}
         <span class="dir-more">Registruotis masažui <svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></span>
       </a>
     </div>
+    <div class="block">
+      <h3 class="sub-title">Dienos ritmas</h3>
+      <div class="day">
+        <div class="day-pins" aria-hidden="true"><span style="left:8.333%">07:00</span><span style="left:50%">12:00</span></div>
+        <div class="day-bar" role="img" aria-label="Nuo 06:00 iki 15:00 – ARC Personal asmeninės treniruotės, 07:00 ir 12:00 – ARC Groups grupinės treniruotės, nuo 15:00 – ARC Teams komandų treniruotės">
+          <div class="seg-p"></div><div class="seg-t"></div>
+          <i class="pin" style="left:8.333%"></i><i class="pin" style="left:50%"></i>
+        </div>
+        <div class="day-scale" aria-hidden="true"><span style="left:0">06:00</span><span class="c" style="left:75%">15:00</span></div>
+        <div class="day-legend">
+          <span><i style="background:var(--accent)"></i>ARC Personal – asmeninės treniruotės · 06:00–15:00</span>
+          <span><i style="background:#fff"></i>ARC Groups – grupinės treniruotės · 07:00 ir 12:00</span>
+          <span><i style="background:#4A4B44"></i>ARC Teams – komandų treniruotės · nuo 15:00</span>
+        </div>
+      </div>
+    </div>
+
   </div>
 </section>
 
@@ -409,65 +437,43 @@ body.modal-open{overflow:hidden}
     <div class="sec-head dir-head">
       <div>
         <svg class="lockup" width="300" height="91" viewBox="365 131.5 1081 328.5" role="img" aria-label="ARC Personal"><use href="#arc-slash" fill="#E60721"/><use href="#arc-letters" fill="#E60721"/><use href="#arc-w-personal" fill="#E60721"/></svg>
-        <h2 class="title">Treniruotės<br>su treneriu</h2>
+        <h2 class="title">Asmeninės<br>treniruotės</h2>
       </div>
-      <p>Asmeninės ar grupinės – pasirink formatą, kuris tinka tavo tikslams ir dienotvarkei. Iki 15:00 salėje treniruojamasi su treneriu.</p>
+      <p>Treniruokis individualiai su treneriu pagal programą, sudarytą tavo tikslams. Iki 15:00 salėje treniruojamasi su treneriu.</p>
     </div>
 
     <div class="formats">
-      <article class="fcard">
+      <article class="fcard hl">
         <div class="when">06:00–15:00</div>
         <h3>Asmeninės treniruotės</h3>
         <div class="price"><b>30 €</b><span>/ mėn. salės abonementas</span></div>
-        <p>Treniruojiesi individualiai su treneriu pagal programą, sudarytą tavo tikslams.</p>
+        <p>Prie abonemento – asmeninio trenerio paslaugos, kurių kainą aptarsi su pasirinktu treneriu.</p>
         <ul class="features">
           <li><svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Individuali programa ir technikos priežiūra</li>
           <li><svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Laiką deriniesi su savo treneriu</li>
           <li><svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Trenerio paslaugų kaina – individuali</li>
         </ul>
-        <a href="#kontaktai" class="btn btn-outline" data-book="personal">Registruotis</a>
+        <a href="#kontaktai" class="btn btn-accent" data-book="personal">Registruotis</a>
       </article>
-      <article class="fcard hl">
-        <div class="when">07:00 ir 12:00</div>
-        <h3>Grupinės treniruotės</h3>
-        <div class="price"><b>99 €</b><span>/ mėn.</span></div>
-        <p>Trenerio vedamos treniruotės nedidelėje grupėje – motyvacija ir aiški struktūra.</p>
+      <article class="fcard">
+        <div class="when">Progreso sekimas</div>
+        <h3>Testavimai</h3>
+        <p>Individualūs testavimai parodo, nuo ko pradedi, ir leidžia objektyviai matyti progresą.</p>
         <ul class="features">
-          <li><svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Treniruotes veda treneris</li>
-          <li><svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Tinka įvairaus pasirengimo žmonėms</li>
-          <li><svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Du laikai: rytą arba per pietus</li>
+          <li><svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Pradinis lygis prieš pradedant</li>
+          <li><svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Pakartotiniai testavimai progresui matyti</li>
+          <li><svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Rezultatai padeda koreguoti programą</li>
         </ul>
-        <a href="#kontaktai" class="btn btn-accent" data-book="group">Registruotis į grupę</a>
+        <a href="#kontaktai" class="btn btn-outline" data-book="personal">Klausti apie testavimą</a>
       </article>
-    </div>
-    <div class="strip">
-      <h3>Testavimai</h3>
-      <p>Individualūs testavimai parodo, nuo ko pradedi, ir leidžia objektyviai matyti progresą. Apie testavimą paklausk savo trenerio.</p>
-    </div>
-
-    <div class="block">
-      <h3 class="sub-title">Dienos ritmas</h3>
-      <div class="day">
-        <div class="day-pins" aria-hidden="true"><span style="left:8.333%">07:00</span><span style="left:50%">12:00</span></div>
-        <div class="day-bar" role="img" aria-label="Nuo 06:00 iki 15:00 – asmeninės treniruotės su treneriu, 07:00 ir 12:00 – grupinės treniruotės, nuo 15:00 – komandų treniruotės">
-          <div class="seg-p"></div><div class="seg-t"></div>
-          <i class="pin" style="left:8.333%"></i><i class="pin" style="left:50%"></i>
-        </div>
-        <div class="day-scale" aria-hidden="true"><span style="left:0">06:00</span><span class="c" style="left:75%">15:00</span></div>
-        <div class="day-legend">
-          <span><i style="background:var(--accent)"></i>Asmeninės treniruotės su treneriu · 06:00–15:00</span>
-          <span><i style="background:#fff"></i>Grupinės treniruotės · 07:00 ir 12:00</span>
-          <span><i style="background:#4A4B44"></i>ARC Teams – komandų treniruotės · nuo 15:00</span>
-        </div>
-      </div>
     </div>
 
     <div class="block">
       <h3 class="sub-title">Kaip prisijungti</h3>
       <ol class="steps">
-        <li><strong>Pasirink formatą</strong><span>Asmeninės treniruotės su treneriu ar grupė 07:00 arba 12:00.</span></li>
-        <li><strong>Užsiregistruok</strong><span>Palik užklausą – susisieksime ir suderinsime laiką.</span></li>
-        <li><strong>Ateik į pirmą treniruotę</strong><span>Treneris aptars tavo tikslus ir parinks krūvį pagal tavo lygį.</span></li>
+        <li><strong>Užsiregistruok</strong><span>Palik užklausą arba paskambink – padėsime parinkti trenerį.</span></li>
+        <li><strong>Suderink su treneriu</strong><span>Treneris aptars tavo tikslus ir patogų treniruočių laiką.</span></li>
+        <li><strong>Treniruokis pagal planą</strong><span>Programa ir krūvis pritaikomi tavo lygiui.</span></li>
       </ol>
       <div class="btn-row join-cta">
         <a href="#kontaktai" class="btn btn-accent" data-book="personal">Registruotis treniruotei <svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
@@ -481,8 +487,58 @@ body.modal-open{overflow:hidden}
       <!-- TRENERIAI: nuotrauką įdėkite taip: <div class="photo ph-img"><img src="images/vardas.jpg" alt="Vardas Pavardė"></div> -->
       <div class="people">
         <div class="person"><div class="photo placeholder ph-img"><span>Trenerio nuotrauka</span></div><div><div class="person-name">Vardas Pavardė</div><div class="person-role">Asmeninės treniruotės</div><p class="person-desc">Trumpas aprašymas: patirtis, specializacija, kvalifikacija.</p></div></div>
-        <div class="person"><div class="photo placeholder ph-img"><span>Trenerio nuotrauka</span></div><div><div class="person-name">Vardas Pavardė</div><div class="person-role">Grupinės treniruotės</div><p class="person-desc">Trumpas aprašymas: patirtis, specializacija, kvalifikacija.</p></div></div>
+        <div class="person"><div class="photo placeholder ph-img"><span>Trenerio nuotrauka</span></div><div><div class="person-name">Vardas Pavardė</div><div class="person-role">Asmeninės treniruotės</div><p class="person-desc">Trumpas aprašymas: patirtis, specializacija, kvalifikacija.</p></div></div>
         <div class="person"><div class="photo placeholder ph-img"><span>Trenerio nuotrauka</span></div><div><div class="person-name">Vardas Pavardė</div><div class="person-role">Atletinis rengimas</div><p class="person-desc">Trumpas aprašymas: patirtis, specializacija, kvalifikacija.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ARC GROUPS ============ -->
+<section id="groups" class="section light">
+  <div class="container">
+    <div class="sec-head dir-head">
+      <div>
+        <svg class="lockup" width="300" height="91" viewBox="365 131.5 1081 328.5" role="img" aria-label="ARC Groups"><use href="#arc-slash" fill="#E60721"/><use href="#arc-letters" fill="#0F100D"/><use href="#arc-w-groups" fill="#E60721"/></svg>
+        <h2 class="title">Grupinės<br>treniruotės</h2>
+      </div>
+      <p>Trenerio vedamos treniruotės grupėje – rytą arba per pietus. Tinka įvairaus pasirengimo žmonėms: treneris pritaiko krūvį kiekvienam.</p>
+    </div>
+    <div class="formats">
+      <article class="tcard">
+        <div class="tcard-time">07:00</div>
+        <h3>Rytinė grupė</h3>
+        <p>Pradėk dieną treniruote ir būk laisvas visą likusią dieną.</p>
+        <a href="#groups" class="btn btn-outline" data-book="group07">Registruotis 07:00</a>
+      </article>
+      <article class="tcard">
+        <div class="tcard-time">12:00</div>
+        <h3>Pietų grupė</h3>
+        <p>Treniruotė per pietų pertrauką – energijos antrai dienos pusei.</p>
+        <a href="#groups" class="btn btn-outline" data-book="group12">Registruotis 12:00</a>
+      </article>
+      <article class="fcard">
+        <div class="when">Mėnesio abonementas</div>
+        <h3>ARC Groups</h3>
+        <div class="price"><b>99 €</b><span>/ mėn.</span></div>
+        <ul class="features">
+          <li><svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Treniruotes veda treneris</li>
+          <li><svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Pasirink 07:00 arba 12:00</li>
+          <li><svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Krūvis pritaikomas tavo lygiui</li>
+        </ul>
+        <a href="#groups" class="btn btn-accent" data-book="group">Registruotis į grupę</a>
+      </article>
+    </div>
+    <div class="block">
+      <h3 class="sub-title">Kaip prisijungti</h3>
+      <ol class="steps">
+        <li><strong>Pasirink laiką</strong><span>Rytinė grupė 07:00 arba pietų grupė 12:00.</span></li>
+        <li><strong>Užsiregistruok</strong><span>Palik užklausą – susisieksime ir suderinsime pirmą treniruotę.</span></li>
+        <li><strong>Ateik į treniruotę</strong><span>Atsinešk sportinę aprangą, avalynę salei ir vandens.</span></li>
+      </ol>
+      <div class="btn-row join-cta">
+        <a href="#groups" class="btn btn-accent" data-book="group">Registruotis į grupę <svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+        <a href="tel:+37068401305" class="btn btn-outline">Skambinti +370 684 01305</a>
       </div>
     </div>
   </div>
@@ -625,7 +681,7 @@ body.modal-open{overflow:hidden}
       </details>
       <details>
         <summary>Kada vyksta grupinės treniruotės?<svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></summary>
-        <p>Grupinės treniruotės vyksta 07:00 ir 12:00. Mėnesio abonementas grupinėms treniruotėms kainuoja 99 €.</p>
+        <p>ARC Groups grupinės treniruotės vyksta 07:00 ir 12:00. Mėnesio abonementas kainuoja 99 €.</p>
       </details>
       <details>
         <summary>Ar galiu sportuoti po 15:00?<svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></summary>
@@ -657,8 +713,10 @@ body.modal-open{overflow:hidden}
       <div class="info-grid">
         <div><div class="info-label">Adresas</div><div class="info-value">Sausio 13-osios g. 2,<br>Vilnius</div><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Sausio+13-osios+g.+2%2C+Vilnius" target="_blank" rel="noopener">Atidaryti Google Maps &rarr;</a></div>
         <div><div class="info-label">Susisiek</div><div class="info-value"><a href="tel:+37068401305">+370 684 01305</a><br><a href="mailto:arcvilnius@gmail.com">arcvilnius@gmail.com</a></div></div>
-        <div><div class="info-label">ARC Personal</div><div class="info-value">06:00–15:00<br>Grupės 07:00 ir 12:00</div></div>
+        <div><div class="info-label">ARC Personal</div><div class="info-value">06:00–15:00</div></div>
+        <div><div class="info-label">ARC Groups</div><div class="info-value">07:00 ir 12:00</div></div>
         <div><div class="info-label">ARC Teams</div><div class="info-value">Nuo 15:00</div></div>
+        <div><div class="info-label">ARC Recovery</div><div class="info-value">Registracija iš anksto</div></div>
       </div>
       <div class="btn-row">
         <a href="#kontaktai" class="btn btn-accent" data-book="any">Registruokis</a>
@@ -680,7 +738,7 @@ body.modal-open{overflow:hidden}
       <p>Atletinio rengimo centras Vilniuje – erdvė tavo progresui.</p>
     </div>
     <nav class="footer-nav" aria-label="Svetainės nuorodos">
-      <div class="footer-col"><span>Kryptys</span><a href="#personal">ARC Personal</a><a href="#teams">ARC Teams</a><a href="#recovery">ARC Recovery</a></div>
+      <div class="footer-col"><span>Kryptys</span><a href="#personal">ARC Personal</a><a href="#groups">ARC Groups</a><a href="#teams">ARC Teams</a><a href="#recovery">ARC Recovery</a></div>
       <div class="footer-col"><span>Informacija</span><a href="#apie">Apie ARC</a><a href="#partneriai">Čia treniruojasi</a><a href="#duk">DUK</a><a href="#kontaktai">Kontaktai</a></div>
       <!-- SOCIALINIAI TINKLAI: href pakeiskite savo puslapių nuorodomis -->
       <div class="footer-col"><span>Sek mus</span><a href="#top">Facebook</a><a href="#top">Instagram</a></div>
@@ -699,9 +757,9 @@ body.modal-open{overflow:hidden}
     <div class="field">
       <label for="r-type">Kas tave domina? <i>*</i></label>
       <select id="r-type" name="Paslauga" required>
-        <option>Asmeninės treniruotės su treneriu</option>
-        <option>Grupinė treniruotė 07:00</option>
-        <option>Grupinė treniruotė 12:00</option>
+        <option>Asmeninės treniruotės (ARC Personal)</option>
+        <option>Grupinė treniruotė 07:00 (ARC Groups)</option>
+        <option>Grupinė treniruotė 12:00 (ARC Groups)</option>
         <option>Masažas (ARC Recovery)</option>
         <option>Dar nežinau – patarkite</option>
       </select>
@@ -760,7 +818,7 @@ body.modal-open{overflow:hidden}
 <script>
 /* ===== ARC NUSTATYMAI – čia įrašykite nuorodas, kai jos bus paruoštos ===== */
 var ARC = {
-  glofoxUrl: '',     // Glofox registracijos nuoroda (asmeninės ir grupinės treniruotės)
+  glofoxUrl: '',     // Glofox registracijos nuoroda (ARC Personal ir ARC Groups)
   treatwellUrl: '',  // Treatwell nuoroda masažo registracijai
   formKey: '',       // Web3Forms raktas – užklausos ateis tiesiai į el. paštą
   email: 'arcvilnius@gmail.com',
@@ -781,7 +839,13 @@ var ARC = {
   var regModal = document.getElementById('reg-modal');
   var teamModal = document.getElementById('team-modal');
   var regType = document.getElementById('r-type');
-  var PRESET = { personal: 'Asmeninės treniruotės su treneriu', group: 'Grupinė treniruotė 07:00', massage: 'Masažas (ARC Recovery)' };
+  var PRESET = {
+    personal: 'Asmeninės treniruotės (ARC Personal)',
+    group: 'Grupinė treniruotė 07:00 (ARC Groups)',
+    group07: 'Grupinė treniruotė 07:00 (ARC Groups)',
+    group12: 'Grupinė treniruotė 12:00 (ARC Groups)',
+    massage: 'Masažas (ARC Recovery)'
+  };
 
   function openModal(m) {
     var status = m.querySelector('.form-status');
